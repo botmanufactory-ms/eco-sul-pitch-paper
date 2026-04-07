@@ -608,6 +608,163 @@ tr.table-total td {
   font-weight: 700;
 }
 
+/* ========== TIER PLACEMENT ZONE ========== */
+.tier-placement-zone {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--green-600);
+  border: 1px solid var(--green-300);
+  border-radius: var(--radius-sm);
+  padding: 5px 10px;
+  margin: var(--space-sm) 0 var(--space-md);
+  background: color-mix(in srgb, var(--green-100) 40%, transparent);
+}
+
+[data-theme="dark"] .tier-placement-zone {
+  color: var(--green-400);
+  border-color: var(--green-300);
+  background: color-mix(in srgb, var(--green-100) 15%, transparent);
+}
+
+/* ========== PAGE ANATOMY ========== */
+.page-anatomy {
+  margin: var(--space-2xl) 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.page-anatomy-label {
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--border-light);
+  padding: var(--space-sm) var(--space-md);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.page-anatomy-mock {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  background: var(--surface);
+}
+
+.anatomy-block {
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.anatomy-block-label {
+  font-size: 0.65rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.anatomy-article {
+  background: var(--surface-alt);
+  border: 1px dashed var(--border);
+}
+
+.anatomy-lines { display: flex; flex-direction: column; gap: 5px; margin: 6px 0; }
+.aline { height: 6px; background: var(--border); border-radius: 3px; }
+.aline-short { width: 60%; }
+
+.anatomy-inline-tag {
+  margin: 8px 0;
+}
+
+.anatomy-featured {
+  background: color-mix(in srgb, var(--green-900) 6%, transparent);
+  border: 1.5px solid var(--green-300);
+  padding: var(--space-md);
+}
+
+[data-theme="dark"] .anatomy-featured {
+  background: color-mix(in srgb, var(--green-300) 8%, transparent);
+}
+
+.anatomy-destaque-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-sm);
+  padding: 0;
+  background: none;
+}
+
+.anatomy-block-half {
+  background: color-mix(in srgb, var(--green-600) 8%, transparent);
+  border: 1px solid var(--green-300);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.anatomy-basic-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: var(--space-sm);
+  padding: 0;
+  background: none;
+}
+
+.anatomy-block-third {
+  background: var(--surface-alt);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+}
+
+.anatomy-note {
+  display: flex;
+  align-items: center;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  font-style: italic;
+  background: none !important;
+  border: none !important;
+}
+
+.anatomy-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.anatomy-badge-premium {
+  background: var(--green-900);
+  color: var(--cream);
+}
+
+[data-theme="dark"] .anatomy-badge-premium {
+  background: var(--gold);
+  color: #111;
+}
+
+.anatomy-badge-destaque {
+  background: var(--green-600);
+  color: white;
+}
+
+.anatomy-badge-basic {
+  background: var(--surface-alt);
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 640px) {
+  .anatomy-destaque-row { grid-template-columns: 1fr; }
+  .anatomy-basic-row { grid-template-columns: 1fr 1fr; }
+  .anatomy-note { display: none; }
+}
+
 /* ========== TIER CARDS GRID ========== */
 .tier-grid {
   display: grid;
@@ -852,6 +1009,49 @@ tr.table-total td {
   line-height: 1.5;
 }
 
+.step-phase-split {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.step-phase {
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-left: 3px solid var(--green-300);
+  background: color-mix(in srgb, var(--green-100) 30%, transparent);
+}
+
+.step-phase--data {
+  border-left-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 8%, transparent);
+}
+
+.step-phase-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--green-600);
+  margin-bottom: 4px;
+}
+
+.step-phase-label--data {
+  color: var(--gold-dark);
+}
+
+[data-theme="dark"] .step-phase-label--data {
+  color: var(--gold);
+}
+
+.step-phase-text {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  font-style: italic;
+}
+
 /* ========== ADVANTAGES ========== */
 .advantages-grid {
   display: grid;
@@ -899,12 +1099,31 @@ tr.table-total td {
   margin: var(--space-xl) 0;
 }
 
+.team-grid--two {
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .team-card {
   background: var(--surface);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
   padding: var(--space-xl);
   text-align: center;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.team-grid--two .team-avatar {
+  width: 88px;
+  height: 88px;
+  font-size: 1.75rem;
 }
 
 .team-avatar {
@@ -1108,6 +1327,64 @@ tr.table-total td {
   line-height: 1.5;
 }
 
+/* ========== ALWAYS-ON OUTREACH BANNER ========== */
+.always-on-banner {
+  background: linear-gradient(135deg, var(--green-900) 0%, var(--green-700) 100%);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl) var(--space-2xl);
+  margin-bottom: var(--space-xl);
+  position: relative;
+  overflow: hidden;
+}
+
+.always-on-banner::before {
+  content: '';
+  position: absolute;
+  top: -30px; right: -30px;
+  width: 140px; height: 140px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--gold) 15%, transparent);
+  pointer-events: none;
+}
+
+[data-theme="dark"] .always-on-banner {
+  background: linear-gradient(135deg, #0D1F14 0%, #162D20 100%);
+  border: 1px solid var(--green-300);
+}
+
+.always-on-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: var(--space-sm);
+}
+
+.always-on-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: var(--space-md);
+  letter-spacing: -0.01em;
+}
+
+[data-theme="dark"] .always-on-title {
+  color: var(--green-700);
+}
+
+.always-on-desc {
+  font-size: 0.875rem;
+  color: var(--green-200);
+  line-height: 1.65;
+  max-width: 680px;
+}
+
+[data-theme="dark"] .always-on-desc {
+  color: var(--text-secondary);
+}
+
 /* ========== ASSUMPTIONS LIST ========== */
 .assumptions-list {
   list-style: none;
@@ -1239,6 +1516,7 @@ tr.table-total td {
   .steps-grid { grid-template-columns: repeat(2, 1fr); }
   .advantages-grid { grid-template-columns: 1fr; }
   .team-grid { grid-template-columns: 1fr; }
+  .team-grid--two { grid-template-columns: repeat(2, 1fr); }
   .phases-grid { grid-template-columns: 1fr; }
 }
 
@@ -1377,6 +1655,872 @@ h3.subsection-title {
   max-width: 960px;
   margin: 0 auto;
 }
+
+/* ========== REVENUE CALCULATOR ========== */
+.revenue-calculator {
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  margin: var(--space-xl) 0;
+}
+
+.calc-slider-row {
+  margin-bottom: var(--space-xl);
+}
+
+.calc-label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin-bottom: var(--space-md);
+}
+
+.calc-label strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--green-900);
+}
+
+.calc-range {
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--green-200);
+  outline: none;
+  cursor: pointer;
+}
+
+.calc-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--green-900);
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(27,67,50,0.25);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.calc-range::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 12px rgba(27,67,50,0.35);
+}
+
+.calc-range::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--green-900);
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 8px rgba(27,67,50,0.25);
+}
+
+[data-theme="dark"] .calc-range {
+  background: var(--green-300);
+}
+
+[data-theme="dark"] .calc-range::-webkit-slider-thumb {
+  background: var(--gold);
+}
+
+.calc-ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-sm);
+  padding: 0 2px;
+}
+
+.calc-ticks span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.calc-results {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+.calc-result-card {
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+  border: 1px solid var(--border-light);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.calc-result-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.calc-result-listings {
+  background: var(--green-50);
+  border-color: var(--green-200);
+}
+
+[data-theme="dark"] .calc-result-listings {
+  background: rgba(45,106,79,0.1);
+  border-color: var(--green-300);
+}
+
+.calc-result-v2 {
+  background: rgba(182,141,64,0.06);
+  border-color: rgba(182,141,64,0.3);
+}
+
+.calc-result-v2.inactive {
+  opacity: 0.4;
+}
+
+.calc-result-total {
+  background: var(--green-900);
+  border-color: var(--green-900);
+  color: #FAF8F2;
+}
+
+[data-theme="dark"] .calc-result-total {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #111A15;
+}
+
+.calc-result-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-sm);
+  color: var(--text-muted);
+}
+
+.calc-result-total .calc-result-label {
+  color: rgba(250,248,242,0.7);
+}
+
+[data-theme="dark"] .calc-result-total .calc-result-label {
+  color: rgba(17,26,21,0.7);
+}
+
+.calc-result-value {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.5vw, 1.625rem);
+  font-weight: 700;
+  color: var(--green-900);
+  line-height: 1.1;
+  transition: all 0.35s var(--ease-out);
+}
+
+.calc-result-listings .calc-result-value { color: var(--green-700); }
+.calc-result-v2 .calc-result-value { color: var(--gold-dark); }
+[data-theme="dark"] .calc-result-v2 .calc-result-value { color: var(--gold); }
+.calc-result-total .calc-result-value { color: #FAF8F2; }
+[data-theme="dark"] .calc-result-total .calc-result-value { color: #111A15; }
+
+.calc-result-sub {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: var(--space-xs);
+}
+
+.calc-result-total .calc-result-sub { color: rgba(250,248,242,0.65); }
+[data-theme="dark"] .calc-result-total .calc-result-sub { color: rgba(17,26,21,0.65); }
+
+@media (max-width: 600px) {
+  .calc-results { grid-template-columns: 1fr; }
+}
+
+/* ========== SALES QUOTE CALLOUT ========== */
+.sales-quote-callout {
+  background: var(--green-900);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl) var(--space-xl);
+  margin: var(--space-2xl) 0;
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme="dark"] .sales-quote-callout {
+  background: linear-gradient(135deg, #1A3328, #244A38);
+}
+
+.sales-quote-callout::before {
+  content: '\201C';
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-family: var(--font-display);
+  font-size: 10rem;
+  color: rgba(250,248,242,0.08);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.sales-quote-text {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  color: #FAF8F2;
+  line-height: 1.6;
+  font-style: italic;
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.sales-quote-text em {
+  font-style: normal;
+  color: var(--gold-light);
+}
+
+.sales-quote-note {
+  font-size: 0.8125rem;
+  color: rgba(250,248,242,0.55);
+  margin-top: var(--space-md);
+  font-style: normal;
+  position: relative;
+  z-index: 1;
+}
+
+/* ========== V2 SECTION ========== */
+.v2-section {
+  background: linear-gradient(180deg, var(--green-900) 0%, #244A38 100%);
+  border-top: none;
+  padding: clamp(48px, 8vw, 96px) var(--space-lg);
+}
+
+[data-theme="dark"] .v2-section {
+  background: linear-gradient(180deg, #0D1F14 0%, #1A3328 100%);
+}
+
+.v2-section .section-number,
+.v2-section .section-title,
+.v2-section .section-subtitle,
+.v2-section .subsection-title,
+.v2-section .body-text,
+.v2-section .callout strong {
+  color: #FAF8F2;
+}
+
+.v2-section .section-title {
+  color: #FAF8F2;
+}
+
+.v2-section .section-subtitle,
+.v2-section .body-text {
+  color: rgba(250,248,242,0.8);
+}
+
+.v2-section .callout {
+  background: rgba(250,248,242,0.07);
+  border-left-color: var(--gold);
+  color: rgba(250,248,242,0.8);
+}
+
+.v2-section .callout strong { color: var(--gold-light); }
+
+.v2-booking-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+  margin: var(--space-xl) 0;
+}
+
+.v2-booking-card {
+  background: rgba(250,248,242,0.06);
+  border: 1px solid rgba(250,248,242,0.12);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.v2-booking-card:hover {
+  background: rgba(250,248,242,0.1);
+  transform: translateY(-2px);
+}
+
+.v2-booking-visitors {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+  margin-bottom: var(--space-xs);
+}
+
+.v2-booking-revenue {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #FAF8F2;
+  margin-bottom: 2px;
+}
+
+.v2-booking-detail {
+  font-size: 0.75rem;
+  color: rgba(250,248,242,0.5);
+}
+
+.v2-comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin: var(--space-xl) 0;
+}
+
+.v2-comp-card {
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  text-align: center;
+}
+
+.v2-comp-booking {
+  background: rgba(200, 50, 50, 0.12);
+  border: 1px solid rgba(200,80,80,0.25);
+}
+
+.v2-comp-ecosul {
+  background: rgba(182,141,64,0.12);
+  border: 1px solid rgba(182,141,64,0.3);
+}
+
+.v2-comp-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: var(--space-sm);
+  color: rgba(250,248,242,0.6);
+}
+
+.v2-comp-pct {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: var(--space-xs);
+}
+
+.v2-comp-booking .v2-comp-pct { color: rgba(255,120,120,0.9); }
+.v2-comp-ecosul .v2-comp-pct { color: var(--gold-light); }
+
+.v2-comp-desc {
+  font-size: 0.8125rem;
+  color: rgba(250,248,242,0.6);
+}
+
+@media (max-width: 600px) {
+  .v2-booking-grid { grid-template-columns: 1fr; }
+  .v2-comparison { grid-template-columns: 1fr; }
+}
+
+/* ========== PRICING CARD HOVER + BADGE ========== */
+.card {
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.badge-recommended {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 14px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+[data-theme="dark"] .badge-recommended {
+  background: var(--gold);
+  color: #111A15;
+}
+
+.card-highlight {
+  position: relative;
+}
+
+/* Traffic projection table — phase highlight */
+.phase-v2-trigger td:first-child {
+  font-weight: 700;
+  color: var(--gold-dark);
+}
+
+[data-theme="dark"] .phase-v2-trigger td:first-child {
+  color: var(--gold);
+}
+
+/* ========== HOW IT WORKS ========== */
+.how-it-works {
+  background: var(--surface);
+}
+
+.flow-steps {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0;
+  margin: var(--space-2xl) 0 var(--space-xl);
+}
+
+.flow-step {
+  flex: 1;
+  padding: var(--space-xl);
+  background: var(--cream);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  position: relative;
+}
+
+.flow-step-number {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--green-300);
+  line-height: 1;
+  margin-bottom: var(--space-sm);
+  letter-spacing: -0.03em;
+  border: 2px solid var(--green-300);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: var(--green-900);
+}
+
+[data-theme="dark"] .flow-step-number {
+  border-color: var(--green-300);
+  color: var(--green-900);
+}
+
+.flow-step-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: var(--space-md);
+  color: var(--green-700);
+}
+
+.flow-step-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--green-900);
+  margin-bottom: var(--space-sm);
+}
+
+.flow-step-text {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.flow-step-highlight {
+  margin-top: var(--space-md);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  font-style: italic;
+}
+
+[data-theme="dark"] .flow-step-highlight {
+  color: var(--gold);
+}
+
+/* ---- Flow Example Box ---- */
+.flow-example {
+  margin-top: var(--space-lg);
+  background: var(--surface-alt);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+  font-size: 0.8125rem;
+}
+
+[data-theme="dark"] .flow-example {
+  background: var(--green-50);
+  border-color: var(--border);
+}
+
+.flow-example-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: var(--space-sm);
+}
+
+[data-theme="dark"] .flow-example-label {
+  color: var(--gold);
+}
+
+.flow-example-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.flow-example-search,
+.flow-example-article {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.flow-example-search {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 5px 8px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+[data-theme="dark"] .flow-example-search {
+  background: var(--white);
+}
+
+.flow-example-arrow {
+  color: var(--green-400);
+  font-size: 1rem;
+  line-height: 1;
+  padding-left: 6px;
+  font-weight: 300;
+}
+
+.flow-example-article {
+  padding: 4px 6px;
+  font-style: italic;
+}
+
+.flow-example-partner {
+  margin-top: 4px;
+  background: color-mix(in srgb, var(--gold) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gold) 30%, transparent);
+  border-radius: var(--radius-sm);
+  padding: var(--space-sm) 10px;
+}
+
+.flow-example-partner-badge {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 3px;
+}
+
+[data-theme="dark"] .flow-example-partner-badge {
+  color: var(--gold-light);
+}
+
+.flow-example-partner-name {
+  font-weight: 700;
+  color: var(--green-900);
+  font-size: 0.875rem;
+  margin-bottom: 3px;
+}
+
+[data-theme="dark"] .flow-example-partner-name {
+  color: var(--green-700);
+}
+
+.flow-example-partner-desc {
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.flow-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 var(--space-md);
+  flex-shrink: 0;
+  color: var(--gold);
+  margin-top: 32px;
+}
+
+.flow-arrow svg {
+  width: 32px;
+  height: 32px;
+}
+
+@media (max-width: 768px) {
+  .flow-steps {
+    flex-direction: column;
+  }
+  .flow-arrow {
+    transform: rotate(90deg);
+    padding: var(--space-sm) 0;
+    margin-top: 0;
+    align-self: center;
+  }
+}
+
+/* ========== SCROLL HINT BANNER ========== */
+.scroll-hint-banner {
+  background: color-mix(in srgb, var(--gold) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gold) 35%, transparent);
+  border-radius: var(--radius-md);
+  padding: var(--space-md) var(--space-lg);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+  margin-bottom: var(--space-xl);
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+[data-theme="dark"] .scroll-hint-banner {
+  color: var(--gold-light);
+}
+
+/* ========== EXAMPLE CARDS ========== */
+.example-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+  margin: var(--space-xl) 0;
+}
+
+.example-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  cursor: pointer;
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+  position: relative;
+  text-decoration: none;
+  display: block;
+  color: inherit;
+}
+
+.example-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--green-600);
+}
+
+.example-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--space-sm);
+  gap: var(--space-sm);
+}
+
+.example-card-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--green-900);
+  line-height: 1.2;
+}
+
+.example-card-open {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.example-card:hover .example-card-open {
+  color: var(--green-600);
+}
+
+.example-card-open svg {
+  width: 16px;
+  height: 16px;
+}
+
+.example-card-subtitle {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: var(--space-md);
+  font-style: italic;
+}
+
+.example-card-badge {
+  display: inline-block;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 100px;
+  margin-bottom: var(--space-md);
+}
+
+.example-card-badge--gold {
+  background: rgba(182,141,64,0.15);
+  color: var(--gold-dark);
+  border: 1px solid rgba(182,141,64,0.3);
+}
+
+[data-theme="dark"] .example-card-badge--gold {
+  color: var(--gold);
+}
+
+.example-card-badge--green {
+  background: var(--green-100);
+  color: var(--green-700);
+  border: 1px solid var(--green-200);
+}
+
+.example-card-text {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+@media (max-width: 768px) {
+  .example-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ========== LANGUAGE BADGE ========== */
+.lang-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 100px;
+  text-transform: uppercase;
+}
+
+.lang-badge--pt { background: rgba(45,106,79,0.12); color: #1B5E20; }
+.lang-badge--es { background: rgba(230,126,34,0.12); color: #B5440A; }
+.lang-badge--en { background: rgba(41,128,185,0.12); color: #0D4F7C; }
+.lang-badge--de { background: rgba(100,100,110,0.12); color: #3D3D4A; }
+
+[data-theme="dark"] .lang-badge--pt { background: rgba(45,106,79,0.25); color: var(--green-300); }
+[data-theme="dark"] .lang-badge--es { background: rgba(230,126,34,0.2); color: #FFAA60; }
+[data-theme="dark"] .lang-badge--en { background: rgba(41,128,185,0.2); color: #7EC8E3; }
+[data-theme="dark"] .lang-badge--de { background: rgba(150,150,160,0.15); color: #BCBCC8; }
+
+/* ========== COMPETITION BADGE ========== */
+.competition-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 100px;
+  white-space: nowrap;
+}
+
+.competition-badge--low { background: rgba(45,106,79,0.12); color: #1B5E20; }
+.competition-badge--medium { background: rgba(230,168,34,0.12); color: #8B6200; }
+.competition-badge--high { background: rgba(200,50,50,0.1); color: #9B2335; }
+
+[data-theme="dark"] .competition-badge--low { background: rgba(45,106,79,0.25); color: var(--green-300); }
+[data-theme="dark"] .competition-badge--medium { background: rgba(230,168,34,0.2); color: #FFCC44; }
+[data-theme="dark"] .competition-badge--high { background: rgba(200,50,50,0.18); color: #FF8080; }
+
+/* ========== PRINCIPLE BLOCK ========== */
+.principle-block {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: var(--space-2xl);
+  margin: var(--space-xl) 0;
+}
+
+.principle-col {
+  text-align: center;
+}
+
+.principle-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.principle-statement {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2vw, 1.375rem);
+  font-weight: 700;
+  color: var(--green-900);
+  line-height: 1.25;
+}
+
+.principle-arrow {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--gold);
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+@media (max-width: 640px) {
+  .principle-block {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    padding: var(--space-xl) var(--space-lg);
+  }
+  .principle-arrow {
+    transform: rotate(90deg);
+    justify-self: center;
+  }
+}
+
+/* ========== KEYWORD OPPORTUNITY CALLOUT ========== */
+.opportunity-callout {
+  background: linear-gradient(135deg, rgba(27,67,50,0.06) 0%, rgba(182,141,64,0.08) 100%);
+  border: 1.5px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  margin: var(--space-xl) 0;
+}
+
+[data-theme="dark"] .opportunity-callout {
+  background: linear-gradient(135deg, rgba(27,67,50,0.25) 0%, rgba(182,141,64,0.12) 100%);
+}
+
+.opportunity-callout p {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.opportunity-callout strong {
+  color: var(--green-900);
+}
 </style>
 </head>
 
@@ -1396,12 +2540,15 @@ h3.subsection-title {
 
     <nav class="header-nav" id="headerNav">
       <a href="#summary" data-de="Zusammenfassung" data-pt="Resumo">Zusammenfassung</a>
+      <a href="#how-it-works" data-de="Wie es funktioniert" data-pt="Como funciona">Wie es funktioniert</a>
       <a href="#revenue" data-de="Einnahmen" data-pt="Receitas">Einnahmen</a>
       <a href="#market" data-de="Markt" data-pt="Mercado">Markt</a>
       <a href="#tiers" data-de="Stufen" data-pt="Planos">Stufen</a>
       <a href="#seo" data-de="SEO" data-pt="SEO">SEO</a>
+      <a href="#examples" data-de="Beispiele" data-pt="Exemplos">Beispiele</a>
       <a href="#sales" data-de="Vertrieb" data-pt="Vendas" data-en="Sales" data-es="Ventas">Vertrieb</a>
       <a href="#keywords" data-de="Keywords" data-pt="Keywords" data-en="Keywords" data-es="Keywords">Keywords</a>
+      <a href="#v2" data-de="V2" data-pt="V2">V2</a>
       <a href="#finance" data-de="Finanzen" data-pt="Finanças" data-en="Finance" data-es="Finanzas">Finanzen</a>
       <a href="#why" data-de="Warum" data-pt="Por quê">Warum</a>
       <a href="#risks" data-de="Risiken" data-pt="Riscos">Risiken</a>
@@ -1426,12 +2573,15 @@ h3.subsection-title {
 <!-- Mobile Nav -->
 <nav class="mobile-nav" id="mobileNav">
   <a href="#summary" onclick="closeMobileMenu()" data-de="Executive Summary" data-pt="Resumo Executivo">Executive Summary</a>
+  <a href="#how-it-works" onclick="closeMobileMenu()" data-de="Wie es funktioniert" data-pt="Como funciona">Wie es funktioniert</a>
+  <a href="#examples" onclick="closeMobileMenu()" data-de="Live-Beispiele" data-pt="Exemplos ao Vivo">Live-Beispiele</a>
   <a href="#revenue" onclick="closeMobileMenu()" data-de="Wie Eco Sul Geld verdient" data-pt="Como a Eco Sul Ganha Dinheiro">Wie Eco Sul Geld verdient</a>
   <a href="#market" onclick="closeMobileMenu()" data-de="Marktchance" data-pt="Oportunidade de Mercado">Marktchance</a>
   <a href="#tiers" onclick="closeMobileMenu()" data-de="Listing-Stufen" data-pt="Planos de Listagem">Listing-Stufen</a>
   <a href="#seo" onclick="closeMobileMenu()" data-de="SEO-Potenzial" data-pt="Potencial de SEO">SEO-Potenzial</a>
   <a href="#sales" onclick="closeMobileMenu()" data-de="Vertriebsstrategie" data-pt="Estratégia de Vendas" data-en="Sales Strategy" data-es="Estrategia de Ventas">Vertriebsstrategie</a>
   <a href="#keywords" onclick="closeMobileMenu()" data-de="Keyword-Strategie" data-pt="Estratégia de Keywords" data-en="Keyword Strategy" data-es="Estrategia de Keywords">Keyword-Strategie</a>
+  <a href="#v2" onclick="closeMobileMenu()" data-de="V2 Buchungssystem" data-pt="V2 Sistema de Reservas" data-en="V2 Booking System">V2 Buchungssystem</a>
   <a href="#finance" onclick="closeMobileMenu()" data-de="Finanzprognose" data-pt="Projeção Financeira" data-en="Financial Projection" data-es="Proyección Financiera">Finanzprognose</a>
   <a href="#why" onclick="closeMobileMenu()" data-de="Warum Eco Sul funktioniert" data-pt="Por que a Eco Sul Funciona">Warum Eco Sul funktioniert</a>
   <a href="#risks" onclick="closeMobileMenu()" data-de="Risiken" data-pt="Riscos">Risiken</a>
@@ -1471,24 +2621,115 @@ h3.subsection-title {
 
     <div class="kpi-row">
       <div class="kpi-card">
-        <div class="kpi-value" data-counter="1929">0</div>
-        <div class="kpi-label" data-de="Betriebe" data-pt="Estabelecimentos">Betriebe</div>
+        <div class="kpi-value">~2.880</div>
+        <div class="kpi-label" data-de="eco-relevante Betriebe im Süden" data-pt="negócios eco-relevantes no Sul" data-en="eco-relevant businesses in South Brazil">eco-relevante Betriebe im Süden</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-value">R$ 2,7 <span style="font-size:0.6em">Mio</span></div>
-        <div class="kpi-label" data-de="Umsatz Jahr 3" data-pt="Receita Ano 3">Umsatz Jahr 3</div>
+        <div class="kpi-value">R$ 551.000<span style="font-size:0.55em;display:block;margin-top:2px;color:var(--text-muted)" data-de="/mês" data-pt="/mês">/mês</span></div>
+        <div class="kpi-label" data-de="bei 600 Seiten" data-pt="com 600 páginas">bei 600 Seiten</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-value">11,5%</div>
-        <div class="kpi-label">CAGR</div>
+        <div class="kpi-value">3 <span style="font-size:0.45em;opacity:0.5;font-weight:400">+4</span></div>
+        <div class="kpi-label" data-de="Kern-Revenue-Streams + 4 nachgelagert" data-pt="Fontes de receita principais + 4 secundárias" data-en="Core revenue streams + 4 secondary">Kern-Revenue-Streams + 4 nachgelagert</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-value" data-counter="8">0</div>
-        <div class="kpi-label" data-de="Einnahmeströme" data-pt="Fontes de Receita" data-en="Revenue Streams" data-es="Fuentes de Ingreso">Einnahmeströme</div>
+        <div class="kpi-value">60%</div>
+        <div class="kpi-label" data-de="Auslastung (Conversion Target)" data-pt="Ocupação (Meta de Conversão)">Auslastung (Conversion Target)</div>
       </div>
     </div>
 
-    <p class="body-text" data-de="Eco Sul ist die erste spezialisierte Plattform für nachhaltigen Ökotourismus in Südbrasilien. Die Plattform vereint acht Einnahmequellen — Listing-Abonnements, Buchungskommissionen, den Eco Sul Award, das Eco Sul Siegel, Website-Services, Datenmonetarisierung, Werbung und Affiliate-Marketing — in einem sich selbst verstärkenden Flywheel-Modell. Jeder Einnahmestrom stärkt die anderen." data-pt="A Eco Sul é a primeira plataforma especializada em ecoturismo sustentável no Sul do Brasil. A plataforma combina oito fontes de receita — assinaturas de listagem, comissões de reservas, o Prêmio Eco Sul, o Selo Eco Sul, serviços de website, monetização de dados, publicidade e marketing de afiliados — em um modelo flywheel autorreforçante. Cada fonte de receita fortalece as outras." data-en="Eco Sul is the first specialized platform for sustainable ecotourism in southern Brazil. The platform combines eight revenue streams — listing subscriptions, booking commissions, the Eco Sul Award, the Eco Sul Seal, website services, data monetization, advertising, and affiliate marketing — in a self-reinforcing flywheel model." data-es="Eco Sul es la primera plataforma especializada en ecoturismo sostenible en el sur de Brasil. La plataforma combina ocho fuentes de ingreso — suscripciones de listado, comisiones de reserva, el Premio Eco Sul, el Sello Eco Sul, servicios de sitio web, monetización de datos, publicidad y marketing de afiliados — en un modelo flywheel autorreforzante.">Eco Sul ist die erste spezialisierte Plattform für nachhaltigen Ökotourismus in Südbrasilien. Die Plattform vereint acht Einnahmequellen — Listing-Abonnements, Buchungskommissionen, den Eco Sul Award, das Eco Sul Siegel, Website-Services, Datenmonetarisierung, Werbung und Affiliate-Marketing — in einem sich selbst verstärkenden Flywheel-Modell. Jeder Einnahmestrom stärkt die anderen.</p>
+    <p class="body-text" data-de="Eco Sul ist die erste spezialisierte Plattform für nachhaltigen Ökotourismus in Südbrasilien. Das Modell ist bewusst einfach und fokussiert: <strong>Listings Premium</strong> als stabiles Kerngeschäft (R$89–490/mês), <strong>Buchungskommissionen (V2)</strong> als Wachstumstreiber ab 30.000 Besuchern/Monat und <strong>Webdesign für Partner</strong> als natürlicher Upsell. Drei Kern-Einnahmeströme — klar, skalierbar, sich gegenseitig verstärkend. Dazu kommen ab Jahr 2 vier weitere nachgelagerte Streams (Datenmonetarisierung, Werbung, Eco Sul Award & Siegel, Affiliate), die passiv mit dem Traffic wachsen." data-pt="A Eco Sul é a primeira plataforma especializada em ecoturismo sustentável no Sul do Brasil. O modelo é deliberadamente simples e focado: <strong>Listings Premium</strong> como negócio principal estável (R$89–490/mês), <strong>Comissões de Reservas (V2)</strong> como motor de crescimento a partir de 30.000 visitantes/mês e <strong>Webdesign para Parceiros</strong> como upsell natural. Três fontes de receita principais — claras, escaláveis, que se reforçam mutuamente. A partir do Ano 2, mais quatro fontes secundárias (monetização de dados, publicidade, Prêmio &amp; Selo, afiliados) crescem passivamente com o tráfego." data-en="Eco Sul is the first specialized platform for sustainable ecotourism in Southern Brazil. The model is deliberately simple and focused: <strong>Premium Listings</strong> as stable core business (R$89–490/month), <strong>Booking Commissions (V2)</strong> as growth engine from 30,000 visitors/month, and <strong>Web Design for Partners</strong> as a natural upsell. Three core revenue streams — clear, scalable, mutually reinforcing. From Year 2, four additional secondary streams (data monetization, advertising, Award &amp; Seal, affiliate) grow passively with traffic.">Eco Sul ist die erste spezialisierte Plattform für nachhaltigen Ökotourismus in Südbrasilien. Das Modell ist bewusst einfach und fokussiert: <strong>Listings Premium</strong> als stabiles Kerngeschäft (R$89–490/mês), <strong>Buchungskommissionen (V2)</strong> als Wachstumstreiber ab 30.000 Besuchern/Monat und <strong>Webdesign für Partner</strong> als natürlicher Upsell. Drei Kern-Einnahmeströme — klar, skalierbar, sich gegenseitig verstärkend. Dazu kommen ab Jahr 2 vier weitere nachgelagerte Streams, die passiv mit dem Traffic wachsen.</p>
+  </div>
+</section>
+
+<hr class="section-separator">
+
+<!-- ========== HOW IT WORKS ========== -->
+<section class="section how-it-works" id="how-it-works">
+  <div class="section-inner fade-in">
+    <div class="section-number" data-de="00 — Grundprinzip" data-pt="00 — Princípio">00 — Grundprinzip</div>
+    <h2 class="section-title" data-de="Das Prinzip dahinter — einfach erklärt" data-pt="O Princípio — Explicado de Forma Simples">Das Prinzip dahinter — einfach erklärt</h2>
+    <p class="section-subtitle" data-de="Kein SEO-Vorwissen nötig. So funktioniert Eco Sul in drei Schritten." data-pt="Sem precisar de conhecimento em SEO. É assim que a Eco Sul funciona em três passos.">Kein SEO-Vorwissen nötig. So funktioniert Eco Sul in drei Schritten.</p>
+
+    <div class="flow-steps">
+
+      <!-- Schritt 1 -->
+      <div class="flow-step">
+        <div class="flow-step-number">01</div>
+        <svg class="flow-step-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="6" y="4" width="24" height="30" rx="3" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M11 12h14M11 17h14M11 22h9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="30" cy="30" r="7" fill="var(--green-100)" stroke="var(--green-600)" stroke-width="1.5"/>
+          <path d="M27 30l2 2 4-3" stroke="var(--green-700)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="flow-step-title" data-de="Content" data-pt="Conteúdo">Content</div>
+        <p class="flow-step-text" data-de="Wir veröffentlichen detaillierte Reiseführer über Destinationen im Süden Brasiliens — Wasserfälle, Trails, Parks, Restaurants, Pousadas. Auf Portugiesisch, Spanisch, Englisch und Deutsch." data-pt="Publicamos guias detalhados sobre destinos no Sul do Brasil — cachoeiras, trilhas, parques, restaurantes, pousadas. Em português, espanhol, inglês e alemão.">Wir veröffentlichen detaillierte Reiseführer über Destinationen im Süden Brasiliens — Wasserfälle, Trails, Parks, Restaurants, Pousadas. Auf Portugiesisch, Spanisch, Englisch und Deutsch.</p>
+      </div>
+
+      <!-- Pfeil -->
+      <div class="flow-arrow" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 16h20M20 10l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <!-- Schritt 2 -->
+      <div class="flow-step">
+        <div class="flow-step-number">02</div>
+        <svg class="flow-step-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="18" cy="18" r="11" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M26.5 26.5L34 34" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M14 18h8M18 14v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="flow-step-title" data-de="Traffic" data-pt="Tráfego">Traffic</div>
+        <p class="flow-step-text" data-de="Google findet unsere Seiten. Menschen aus Argentinien, Uruguay, Deutschland, Österreich und dem ganzen Brasilien suchen nach diesen Orten und landen auf Eco Sul — ohne dass wir für Werbung bezahlen." data-pt="O Google encontra nossas páginas. Pessoas da Argentina, Uruguai, Alemanha, Áustria e de todo o Brasil pesquisam esses destinos e chegam na Eco Sul — sem que a gente pague por anúncio.">Google findet unsere Seiten. Menschen aus Argentinien, Uruguay, Deutschland, Österreich und dem ganzen Brasilien suchen nach diesen Orten und landen auf Eco Sul — ohne dass wir für Werbung bezahlen.</p>
+        <p class="flow-step-highlight" data-de="Jede neue Seite = eine neue Tür, die immer offen bleibt." data-pt="Cada nova página = uma nova porta que fica aberta para sempre.">Jede neue Seite = eine neue Tür, die immer offen bleibt.</p>
+      </div>
+
+      <!-- Pfeil -->
+      <div class="flow-arrow" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M6 16h20M20 10l6 6-6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+
+      <!-- Schritt 3 -->
+      <div class="flow-step">
+        <div class="flow-step-number">03</div>
+        <svg class="flow-step-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="4" y="10" width="32" height="22" rx="3" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M4 16h32" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10 24h6M22 24h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <circle cx="32" cy="8" r="5" fill="var(--gold-light)" stroke="var(--gold)" stroke-width="1.5"/>
+          <path d="M30 8h4M32 6v4" stroke="var(--gold-dark)" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <div class="flow-step-title" data-de="Monetarisierung" data-pt="Monetização">Monetarisierung</div>
+        <p class="flow-step-text" data-de="Hotels, Pousadas und Restaurants bezahlen eine monatliche Gebühr, um direkt in dem Reiseführer zu erscheinen, den ihr potenzieller Gast gerade liest. Keine Streuung — reiner Kontext." data-pt="Hotéis, pousadas e restaurantes pagam uma mensalidade para aparecer diretamente no guia que o potencial hóspede está lendo. Sem dispersão — contexto puro.">Hotels, Pousadas und Restaurants bezahlen eine monatliche Gebühr, um direkt in dem Reiseführer zu erscheinen, den ihr potenzieller Gast gerade liest. Keine Streuung — reiner Kontext.</p>
+
+        <!-- Konkretes Beispiel -->
+        <div class="flow-example" data-de-title="Konkretes Beispiel" data-pt-title="Exemplo concreto">
+          <div class="flow-example-label" data-de="Beispiel" data-pt="Exemplo">Beispiel</div>
+          <div class="flow-example-body">
+            <div class="flow-example-search">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              <span data-de="„Wanderungen Urubici Brasilien"" data-pt="„Trilhas Urubici Brasil"">"Wanderungen Urubici Brasilien"</span>
+            </div>
+            <div class="flow-example-arrow">↓</div>
+            <div class="flow-example-article">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span data-de="Eco Sul Artikel: „Wandern in Urubici — die 6 besten Trails"" data-pt="Artigo Eco Sul: „Trilhas em Urubici — os 6 melhores percursos"">Eco Sul Artikel: „Wandern in Urubici — die 6 besten Trails"</span>
+            </div>
+            <div class="flow-example-arrow">↓</div>
+            <div class="flow-example-partner">
+              <div class="flow-example-partner-badge" data-de="Premium-Slot — R$490/mês pro Seite" data-pt="Slot Premium — R$490/mês por página">Premium-Slot — R$490/mês pro Seite</div>
+              <div class="flow-example-partner-name">✦ Bulawayo Lodge</div>
+              <div class="flow-example-partner-desc" data-de="Gehobene Pousada in Urubici — 5 min von den Trails. Bezahlt R$490/mês um auf dieser Seite zu erscheinen: einmal natürlich im Fließtext erwähnt + Top-Karte mit Fotos ganz oben im Partner-Bereich. Dieselbe Lodge kann gleichzeitig auf 5 weiteren Seiten (Serra Catarinense, Morro da Igreja, Trilhas Urubici...) buchen — jede Seite ist ein eigener Slot." data-pt="Pousada premium em Urubici — 5 min das trilhas. Paga R$490/mês para aparecer nesta página: uma vez mencionada naturalmente no texto do artigo + card no topo da seção de parceiros. A mesma pousada pode ao mesmo tempo comprar slots em outras 5 páginas (Serra Catarinense, Morro da Igreja, Trilhas Urubici...) — cada página é um slot independente.">Bezahlt R$490/mês für diesen Slot: natürliche Erwähnung im Fließtext + Top-Partnerkarte. Dieselbe Lodge kann gleichzeitig Slots auf weiteren Seiten kaufen — jede Seite ist ein eigener Slot.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </div>
 </section>
 
@@ -1499,65 +2740,94 @@ h3.subsection-title {
   <div class="section-wide fade-in">
     <div class="section-number" data-de="02 — Geschäftsmodell" data-pt="02 — Modelo de Negócios">02 — Geschäftsmodell</div>
     <h2 class="section-title" data-de="Wie Eco Sul Geld verdient" data-pt="Como a Eco Sul Ganha Dinheiro">Wie Eco Sul Geld verdient</h2>
-    <p class="section-subtitle" data-de="Acht Einnahmeströme in einem selbstverstärkenden Flywheel — das Herzstück des Geschäftsmodells." data-pt="Oito fontes de receita em um flywheel autorreforçante — o coração do modelo de negócios." data-en="Eight revenue streams in a self-reinforcing flywheel — the heart of the business model." data-es="Ocho fuentes de ingreso en un flywheel autorreforzante — el corazón del modelo de negocio.">Acht Einnahmeströme in einem selbstverstärkenden Flywheel — das Herzstück des Geschäftsmodells.</p>
+    <p class="section-subtitle" data-de="Drei fokussierte Kernströme (V1–V3) — plus ein Second Layer, der ab Jahr 2 passiv mit Traffic skaliert." data-pt="Três fontes de receita principais (V1–V3) — mais um segundo nível que escala passivamente com o tráfego a partir do Ano 2." data-en="Three focused core streams (V1–V3) — plus a second layer that scales passively with traffic from Year 2.">Drei fokussierte Kernströme (V1–V3) — plus ein Second Layer, der ab Jahr 2 passiv mit Traffic skaliert.</p>
 
     <div class="table-wrapper">
       <table>
         <thead>
           <tr>
-            <th data-de="Einnahmestrom" data-pt="Fonte de Receita">Einnahmestrom</th>
-            <th data-de="Beschreibung" data-pt="Descrição">Beschreibung</th>
-            <th data-de="Jahr 3 Potenzial" data-pt="Potencial Ano 3">Jahr 3 Potenzial</th>
+            <th data-de="Einnahmestrom" data-pt="Fonte de Receita" data-en="Revenue Stream">Einnahmestrom</th>
+            <th data-de="Beschreibung" data-pt="Descrição" data-en="Description">Beschreibung</th>
+            <th data-de="Potenzial" data-pt="Potencial" data-en="Potential">Potenzial</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td style="font-weight:600;color:var(--green-900)" data-de="Listing-Abonnements" data-pt="Assinaturas de Listagem">Listing-Abonnements</td>
-            <td data-de="3 Stufen: Básico R$89, Destaque R$249, Premium R$490/Monat. 80% von 1.285 Kernbetrieben = 1.028 zahlende" data-pt="3 planos: Básico R$89, Destaque R$249, Premium R$490/mês. 80% de 1.285 negócios principais = 1.028 pagantes">3 Stufen: Básico R$89, Destaque R$249, Premium R$490/Monat. 80% von 1.285 Kernbetrieben = 1.028 zahlende</td>
-            <td style="font-weight:600;">R$ 2.185.000</td>
+            <td style="font-weight:600;color:var(--green-900)" data-de="Listings Premium (V1)" data-pt="Listings Premium (V1)" data-en="Premium Listings (V1)">Listings Premium (V1)</td>
+            <td data-de="3 Stufen: Básico R$89, Destaque R$249, Premium R$490/mês. 10 Slots pro Seite (5 Unterkunft + 5 Gastronomia), 60% Auslastung" data-pt="3 planos: Básico R$89, Destaque R$249, Premium R$490/mês. 10 slots por página (5 hospedagem + 5 gastronomia), 60% de ocupação" data-en="3 tiers: Básico R$89, Destaque R$249, Premium R$490/month. 10 slots per page (5 accommodation + 5 gastronomy), 60% occupancy">3 Stufen: Básico R$89, Destaque R$249, Premium R$490/mês. 10 Slots pro Seite (5 Unterkunft + 5 Gastronomia), 60% Auslastung</td>
+            <td style="font-weight:600;" data-de="R$276.000/mês (300 Seiten)" data-pt="R$276.000/mês (300 páginas)" data-en="R$276,000/month (300 pages)">R$276.000/mês (300 Seiten)</td>
           </tr>
           <tr>
-            <td style="font-weight:600;color:var(--green-900)" data-de="Buchungskommissionen" data-pt="Comissões de Reservas">Buchungskommissionen</td>
-            <td data-de="B2B-Buchungstool, 10% Kommission (Destaque), 5% (Premium). Ø Buchung R$850" data-pt="Ferramenta de reserva B2B, 10% comissão (Destaque), 5% (Premium). Reserva média R$850">B2B-Buchungstool, 10% Kommission (Destaque), 5% (Premium). Ø Buchung R$850</td>
-            <td style="font-weight:600;">R$ 421.000</td>
+            <td style="font-weight:600;color:var(--green-900)" data-de="Buchungskommissionen (V2)" data-pt="Comissões de Reservas (V2)" data-en="Booking Commissions (V2)">Buchungskommissionen (V2)</td>
+            <td data-de="10% Kommission. Aktivierung bei 30.000 Besuchern/Monat. 2% Conversion × Ø R$300 Nacht" data-pt="10% comissão. Ativação com 30.000 visitantes/mês. 2% conversão × R$300 média por noite" data-en="10% commission. Activation at 30,000 visitors/month. 2% conversion × avg R$300/night">10% Kommission. Aktivierung bei 30.000 Besuchern/Monat. 2% Conversion × Ø R$300 Nacht</td>
+            <td style="font-weight:600;" data-de="R$18.000/mês (30k Besucher)" data-pt="R$18.000/mês (30k visitantes)" data-en="R$18,000/month (30k visitors)">R$18.000/mês (30k Besucher)</td>
           </tr>
           <tr>
-            <td style="font-weight:600;color:var(--green-900)" data-de="Datenmonetarisierung" data-pt="Monetização de Dados">Datenmonetarisierung</td>
-            <td data-de="First-Party-Daten: gezielte Mailings R$500–2k, Sponsored Newsletter R$1k–3k, Marktberichte R$2k–10k" data-pt="Dados first-party: mailings segmentados R$500–2k, Newsletter patrocinada R$1k–3k, Relatórios de mercado R$2k–10k">First-Party-Daten: gezielte Mailings R$500–2k, Sponsored Newsletter R$1k–3k, Marktberichte R$2k–10k</td>
-            <td style="font-weight:600;">R$ 72.000</td>
+            <td style="font-weight:600;color:var(--green-900)" data-de="Webdesign für Partner" data-pt="Webdesign para Parceiros" data-en="Web Design for Partners">Webdesign für Partner</td>
+            <td data-de="Sites für Listing-Kunden ohne Web-Präsenz — natürlicher Upsell im bestehenden Vertrauensverhältnis" data-pt="Sites para clientes com listing sem presença web — upsell natural na relação de confiança existente" data-en="Websites for listing clients without web presence — natural upsell within existing trust relationship">Sites für Listing-Kunden ohne Web-Präsenz — natürlicher Upsell im bestehenden Vertrauensverhältnis</td>
+            <td style="font-weight:600;" data-de="Zusatzstrom" data-pt="Receita adicional" data-en="Additional stream">Zusatzstrom</td>
           </tr>
+          <!-- SECOND LAYER separator -->
           <tr>
-            <td style="font-weight:600;color:var(--green-900)" data-de="Werbung & Advertorials" data-pt="Publicidade & Advertorials">Werbung & Advertorials</td>
-            <td data-de="Display Banner CPM R$15–50, Advertorials R$1,5k–5k" data-pt="Banner display CPM R$15–50, Advertorials R$1,5k–5k">Display Banner CPM R$15–50, Advertorials R$1,5k–5k</td>
-            <td style="font-weight:600;">R$ 17.700</td>
+            <td colspan="3" style="padding:var(--space-sm) var(--space-md);background:var(--surface-alt);border-top:2px solid var(--border);">
+              <span style="font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted)" data-de="Second Layer — ab Jahr 2" data-pt="Second Layer — a partir do Ano 2" data-en="Second Layer — from Year 2">Second Layer — ab Jahr 2</span>
+            </td>
           </tr>
-          <tr>
-            <td style="font-weight:600;color:var(--green-900)" data-de="Eco Sul Award" data-pt="Prêmio Eco Sul" data-en="Eco Sul Award" data-es="Premio Eco Sul">Eco Sul Award</td>
-            <td data-de="Bewerbung kostenlos. Gewinner zahlen für Siegel, Fachartikel in führenden Tourismus-Publikationen, Hervorhebung auf Plattform & Newsletter" data-pt="Inscrição gratuita. Vencedores pagam pelo selo, artigo em publicações líderes de turismo, destaque na plataforma & newsletter" data-en="Application free. Winners pay for seal, article in leading tourism publications, platform & newsletter highlight" data-es="Postulación gratuita. Ganadores pagan por sello, artículo en publicaciones líderes de turismo, destaque en plataforma & newsletter">Bewerbung kostenlos. Gewinner zahlen für Siegel, Fachartikel in führenden Tourismus-Publikationen, Hervorhebung auf Plattform & Newsletter</td>
-            <td style="font-weight:600;">R$ 40.000</td>
+          <tr style="opacity:0.75">
+            <td style="font-weight:600;color:var(--text-secondary)" data-de="Datenmonetarisierung" data-pt="Monetização de Dados" data-en="Data Monetization">Datenmonetarisierung</td>
+            <td data-de="First-Party-Daten: gezielte Mailings R$500–2k, Sponsored Newsletter R$1k–3k, Marktberichte R$2k–10k" data-pt="Dados first-party: mailings segmentados R$500–2k, Newsletter patrocinada R$1k–3k, Relatórios de mercado R$2k–10k" data-en="First-party data: targeted mailings R$500–2k, sponsored newsletter R$1k–3k, market reports R$2k–10k">First-Party-Daten: gezielte Mailings R$500–2k, Sponsored Newsletter R$1k–3k, Marktberichte R$2k–10k</td>
+            <td style="font-weight:600;" data-de="ab R$ 72.000/Jahr" data-pt="a partir de R$ 72.000/ano" data-en="from R$ 72,000/year">ab R$ 72.000/Jahr</td>
           </tr>
-          <tr>
-            <td style="font-weight:600;color:var(--green-900)" data-de="Eco Sul Siegel" data-pt="Selo Eco Sul" data-en="Eco Sul Seal" data-es="Sello Eco Sul">Eco Sul Siegel</td>
-            <td data-de="Vor-Ort-Bewertung nach Kriterien (Nachhaltigkeit, Service, Sauberkeit, Umgebung, Gastfreundlichkeit, Angebot, WLAN u.a.). Einbettbares Siegel für die Website des Betriebs" data-pt="Avaliação presencial por critérios (sustentabilidade, serviço, limpeza, ambiente, hospitalidade, oferta, Wi-Fi etc.). Selo incorporável para o site do negócio" data-en="On-site evaluation by criteria (sustainability, service, cleanliness, environment, hospitality, offerings, WiFi etc.). Embeddable seal for the business website" data-es="Evaluación presencial por criterios (sostenibilidad, servicio, limpieza, entorno, hospitalidad, oferta, WiFi etc.). Sello integrable para el sitio web del negocio">Vor-Ort-Bewertung nach Kriterien (Nachhaltigkeit, Service, Sauberkeit, Umgebung, Gastfreundlichkeit, Angebot, WLAN u.a.). Einbettbares Siegel für die Website des Betriebs</td>
-            <td style="font-weight:600;">R$ 75.000</td>
+          <tr style="opacity:0.75">
+            <td style="font-weight:600;color:var(--text-secondary)" data-de="Werbung & Advertorials" data-pt="Publicidade & Advertorials" data-en="Advertising & Advertorials">Werbung & Advertorials</td>
+            <td data-de="Display Banner CPM R$15–50, Advertorials R$1,5k–5k — skaliert automatisch mit Traffic" data-pt="Banner display CPM R$15–50, Advertorials R$1,5k–5k — escala automaticamente com o tráfego" data-en="Display banner CPM R$15–50, advertorials R$1.5k–5k — scales automatically with traffic">Display Banner CPM R$15–50, Advertorials R$1,5k–5k — skaliert automatisch mit Traffic</td>
+            <td style="font-weight:600;" data-de="ab R$ 17.700/Jahr" data-pt="a partir de R$ 17.700/ano" data-en="from R$ 17,700/year">ab R$ 17.700/Jahr</td>
           </tr>
-          <tr>
-            <td style="font-weight:600;color:var(--green-900)" data-de="Website-Service" data-pt="Serviço de Website" data-en="Website Service" data-es="Servicio de Website">Website-Service</td>
-            <td data-de="Neue Websites für Listing-Kunden mit veralteter oder nicht-performanter Online-Präsenz. Fairer Preis als Dienstleistung im Ökosystem" data-pt="Novos sites para clientes com listings que têm presença online desatualizada ou de baixo desempenho. Preço justo como serviço no ecossistema" data-en="New websites for listing clients with outdated or underperforming online presence. Fair price as an ecosystem service" data-es="Nuevos sitios web para clientes con listings que tienen presencia online desactualizada o de bajo rendimiento. Precio justo como servicio en el ecosistema">Neue Websites für Listing-Kunden mit veralteter oder nicht-performanter Online-Präsenz. Fairer Preis als Dienstleistung im Ökosystem</td>
-            <td style="font-weight:600;">R$ 90.000</td>
+          <tr style="opacity:0.75">
+            <td style="font-weight:600;color:var(--text-secondary)" data-de="Eco Sul Award & Siegel" data-pt="Prêmio & Selo Eco Sul" data-en="Eco Sul Award & Seal">Eco Sul Award & Siegel</td>
+            <td data-de="Zertifizierungsmodell für nachhaltige Betriebe. Bewerbung kostenlos, Gewinner zahlen für Siegel & Hervorhebung. Erst ab Jahr 2 (Plattform-Autorität nötig)" data-pt="Modelo de certificação para negócios sustentáveis. Inscrição gratuita, vencedores pagam pelo selo & destaque. Apenas a partir do Ano 2 (autoridade da plataforma necessária)" data-en="Certification model for sustainable businesses. Free application, winners pay for seal & highlight. From Year 2 only (platform authority needed)">Zertifizierungsmodell. Bewerbung kostenlos, Gewinner zahlen für Siegel & Hervorhebung. Erst ab Jahr 2.</td>
+            <td style="font-weight:600;" data-de="ab R$ 115.000/Jahr" data-pt="a partir de R$ 115.000/ano" data-en="from R$ 115,000/year">ab R$ 115.000/Jahr</td>
           </tr>
-          <tr>
-            <td style="font-weight:600;color:var(--green-900)">Affiliate-Marketing</td>
-            <td data-de="Partnerschaften mit Outdoor-Marken, Reiseversicherungen, Airlines" data-pt="Parcerias com marcas outdoor, seguros de viagem, companhias aéreas">Partnerschaften mit Outdoor-Marken, Reiseversicherungen, Airlines</td>
-            <td style="font-weight:600;">R$ 4.200</td>
+          <tr style="opacity:0.75">
+            <td style="font-weight:600;color:var(--text-secondary)" data-de="Affiliate-Marketing" data-pt="Marketing de Afiliados" data-en="Affiliate Marketing">Affiliate-Marketing</td>
+            <td data-de="Outdoor-Ausrüstung, Reiseversicherungen, regionale Produkte — passives Einkommen das mit Traffic wächst" data-pt="Equipamentos outdoor, seguros de viagem, produtos regionais — renda passiva que cresce com o tráfego" data-en="Outdoor gear, travel insurance, regional products — passive income that grows with traffic">Outdoor-Ausrüstung, Reiseversicherungen, regionale Produkte — wächst passiv mit Traffic</td>
+            <td style="font-weight:600;" data-de="Passiv / Traffic-abhängig" data-pt="Passivo / dependente de tráfego" data-en="Passive / traffic-dependent">Passiv / Traffic-abhängig</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="revenue-total">
-      <div class="revenue-total-value">R$ 2.905.000 <span style="font-size:0.5em;opacity:0.7">(~€465.000)</span></div>
-      <div class="revenue-total-label" data-de="Gesamtumsatz Jahr 3" data-pt="Receita total Ano 3" data-en="Total Revenue Year 3" data-es="Ingresos Totales Año 3">Gesamtumsatz Jahr 3</div>
+    <!-- REVENUE CALCULATOR -->
+    <div class="revenue-calculator">
+      <h3 class="subsection-title" style="margin-top:0" data-de="Interaktiver Revenue-Kalkulator" data-pt="Calculadora de Receita Interativa" data-en="Interactive Revenue Calculator">Interaktiver Revenue-Kalkulator</h3>
+      <p class="body-text" style="margin-bottom:var(--space-lg)" data-de="Wie viel Umsatz generiert Eco Sul bei X Seiten? Bewege den Slider." data-pt="Quanto a Eco Sul gera com X páginas? Mova o controle." data-en="How much revenue does Eco Sul generate with X pages? Move the slider.">Wie viel Umsatz generiert Eco Sul bei X Seiten? Bewege den Slider.</p>
+      <div class="calc-slider-row">
+        <label class="calc-label">
+          <span data-de="SEO-Seiten:" data-pt="Páginas SEO:" data-en="SEO Pages:">SEO-Seiten:</span>
+          <strong id="calcPagesDisplay">300</strong>
+        </label>
+        <input type="range" id="calcSlider" min="0" max="3" step="1" value="2" class="calc-range">
+        <div class="calc-ticks">
+          <span>50</span><span>150</span><span>300</span><span>600</span>
+        </div>
+      </div>
+      <div class="calc-results">
+        <div class="calc-result-card calc-result-listings">
+          <div class="calc-result-label" data-de="Listings (V1)" data-pt="Listings (V1)" data-en="Listings (V1)">Listings (V1)</div>
+          <div class="calc-result-value" id="calcListingsValue">R$276.000</div>
+          <div class="calc-result-sub" data-de="/Monat" data-pt="/mês" data-en="/month">/Monat</div>
+        </div>
+        <div class="calc-result-card calc-result-v2" id="calcV2Card">
+          <div class="calc-result-label" data-de="V2 Buchungen" data-pt="V2 Reservas" data-en="V2 Bookings">V2 Buchungen</div>
+          <div class="calc-result-value" id="calcV2Value">R$18.000</div>
+          <div class="calc-result-sub" data-de="/Monat (bei 30k+ Besuchern)" data-pt="/mês (com 30k+ visitantes)" data-en="/month (at 30k+ visitors)">/Monat (bei 30k+ Besuchern)</div>
+        </div>
+        <div class="calc-result-card calc-result-total">
+          <div class="calc-result-label" data-de="Gesamt/Monat" data-pt="Total/mês" data-en="Total/month">Gesamt/Monat</div>
+          <div class="calc-result-value" id="calcTotalValue">R$294.000</div>
+          <div class="calc-result-sub" id="calcTotalSub" data-de="aus Listings + V2" data-pt="de Listings + V2" data-en="from Listings + V2">aus Listings + V2</div>
+        </div>
+      </div>
     </div>
 
     <!-- INTERACTIVE FLYWHEEL -->
@@ -1645,7 +2915,7 @@ h3.subsection-title {
       </div>
     </div>
 
-    <div class="callout" data-de="<strong>Strategischer Vorteil:</strong> Jeder Einnahmestrom verstärkt die anderen. Listing-Abonnements liefern Content und Daten. Das Buchungstool bindet Kunden und generiert Transaktionsdaten. SEO-Traffic macht Werbung wertvoller. Daten ermöglichen gezielte Mailings und Marktberichte. So entsteht ein Wettbewerbsgraben, der mit jeder neuen Buchung tiefer wird." data-pt="<strong>Vantagem estratégica:</strong> Cada fonte de receita reforça as demais. As assinaturas de listagem fornecem conteúdo e dados. A ferramenta de reservas fideliza clientes e gera dados transacionais. O tráfego SEO torna a publicidade mais valiosa. Os dados permitem mailings segmentados e relatórios de mercado. Assim se cria um fosso competitivo que se aprofunda a cada nova reserva."><strong>Strategischer Vorteil:</strong> Jeder Einnahmestrom verstärkt die anderen. Listing-Abonnements liefern Content und Daten. Das Buchungstool bindet Kunden und generiert Transaktionsdaten. SEO-Traffic macht Werbung wertvoller. Daten ermöglichen gezielte Mailings und Marktberichte. So entsteht ein Wettbewerbsgraben, der mit jeder neuen Buchung tiefer wird.</div>
+    <div class="callout" data-de="<strong>Das Flywheel in einem Satz:</strong> Mehr Content → Google findet uns → mehr Besucher → mehr Wert für Partner → mehr Listings. Ein Zyklus, der sich selbst verstärkt." data-pt="<strong>O Flywheel em uma frase:</strong> Mais conteúdo → Google nos encontra → mais visitantes → mais valor para parceiros → mais listings. Um ciclo que se reforça sozinho." data-en="<strong>The flywheel in one sentence:</strong> More content → Google finds us → more visitors → more value for partners → more listings. A cycle that reinforces itself."><strong>Das Flywheel in einem Satz:</strong> Mehr Content → Google findet uns → mehr Besucher → mehr Wert für Partner → mehr Listings. Ein Zyklus, der sich selbst verstärkt.</div>
   </div>
 </section>
 
@@ -1676,26 +2946,45 @@ h3.subsection-title {
       </table>
     </div>
 
-    <h3 class="subsection-title" data-de="Regionale Aufschlüsselung" data-pt="Distribuição Regional">Regionale Aufschlüsselung</h3>
+    <h3 class="subsection-title" data-de="Wie viele relevante Betriebe gibt es?" data-pt="Quantos negócios relevantes existem?" data-en="How many relevant businesses are there?">Wie viele relevante Betriebe gibt es?</h3>
 
-    <div class="table-wrapper">
+    <p class="body-text" data-de="Eine konservative Bottom-up-Schätzung nach Destination — nur Betriebe mit direktem Bezug zu Öko- und Naturtourismus (Pousadas, Ecolodges, Cabanas, Campings, naturnahe Restaurants und Weingüter):" data-pt="Uma estimativa conservadora de baixo para cima por destino — apenas negócios com relação direta ao ecoturismo e turismo de natureza (pousadas, ecolodges, cabanas, campings, restaurantes e vinícolas próximos à natureza):" data-en="A conservative bottom-up estimate by destination — only businesses with direct relevance to eco and nature tourism:">Eine konservative Bottom-up-Schätzung nach Destination — nur Betriebe mit direktem Bezug zu Öko- und Naturtourismus:</p>
+
+    <div class="table-wrapper" style="margin-bottom:var(--space-lg)">
       <table>
         <thead>
           <tr>
-            <th data-de="Bundesstaat" data-pt="Estado">Bundesstaat</th>
-            <th data-de="Kern (zahlend)" data-pt="Principal (pago)">Kern (zahlend)</th>
-            <th data-de="Map-only (kostenlos)" data-pt="Apenas mapa (gratuito)">Map-only (kostenlos)</th>
-            <th>Total</th>
+            <th data-de="Region" data-pt="Região" data-en="Region">Region</th>
+            <th data-de="Wichtigste Destinationen" data-pt="Principais Destinos" data-en="Key Destinations">Wichtigste Destinationen</th>
+            <th data-de="Geschätzte Betriebe" data-pt="Negócios estimados" data-en="Est. Businesses">Geschätzte Betriebe</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>Paraná</td><td>358</td><td>179</td><td>537</td></tr>
-          <tr><td>Santa Catarina</td><td>189</td><td>95</td><td>284</td></tr>
-          <tr><td>Rio Grande do Sul</td><td>738</td><td>370</td><td>1.108</td></tr>
-          <tr class="table-total"><td>Total</td><td>1.285</td><td>644</td><td>1.929</td></tr>
+          <tr>
+            <td style="font-weight:600">Paraná</td>
+            <td data-de="Foz do Iguaçu, Campos Gerais, Ilha do Mel, Morretes, Prudentópolis, Litoral" data-pt="Foz do Iguaçu, Campos Gerais, Ilha do Mel, Morretes, Prudentópolis, Litoral">Foz do Iguaçu, Campos Gerais, Ilha do Mel, Morretes, Prudentópolis, Litoral</td>
+            <td style="font-weight:600">~900</td>
+          </tr>
+          <tr>
+            <td style="font-weight:600">Santa Catarina</td>
+            <td data-de="Serra Catarinense (Urubici, São Joaquim), Florianópolis Naturgebiete, Bombinhas, Blumenau" data-pt="Serra Catarinense (Urubici, São Joaquim), áreas naturais de Florianópolis, Bombinhas, Blumenau">Serra Catarinense (Urubici, São Joaquim), Naturgebiete Florianópolis, Bombinhas, Blumenau</td>
+            <td style="font-weight:600">~750</td>
+          </tr>
+          <tr>
+            <td style="font-weight:600">Rio Grande do Sul</td>
+            <td data-de="Serra Gaúcha (Gramado, Canela), Vale dos Vinhedos, Cambará do Sul, Litoral, Missões, Campanha" data-pt="Serra Gaúcha (Gramado, Canela), Vale dos Vinhedos, Cambará do Sul, Litoral, Missões, Campanha">Serra Gaúcha (Gramado, Canela), Vale dos Vinhedos, Cambará do Sul, Litoral, Missões</td>
+            <td style="font-weight:600">~1.230</td>
+          </tr>
+          <tr class="table-total">
+            <td data-de="Total adressierbarer Markt" data-pt="Total do mercado endereçável" data-en="Total addressable market">Total adressierbarer Markt</td>
+            <td data-de="~35 eco-relevante Destinationen" data-pt="~35 destinos eco-relevantes" data-en="~35 eco-relevant destinations">~35 eco-relevante Destinationen</td>
+            <td style="font-weight:700;font-size:1.1em">~2.880</td>
+          </tr>
         </tbody>
       </table>
     </div>
+
+    <div class="callout" data-de="<strong>Warum der Markt mehr als genug ist:</strong> Wir verkaufen Slots pro Seite — nicht pro Betrieb global. Eine Pousada in Urubici kann gleichzeitig auf der Urubici-Hauptseite, der Morro-da-Igreja-Seite, der Trilhas-Seite und der Serra-Catarinense-Übersichtsseite erscheinen — und zahlt für jeden Slot separat. Bei 300 Seiten mit 60% Auslastung brauchen wir ~1.800 Slots, aber bei durchschnittlich 2–3 Seiten pro Betrieb sind das nur ~700–900 unique Betriebe — ein Bruchteil der ~2.880 im Markt." data-pt="<strong>Por que o mercado é mais que suficiente:</strong> Vendemos slots por página — não por negócio globalmente. Uma pousada em Urubici pode aparecer simultaneamente na página principal de Urubici, na página do Morro da Igreja, na página de Trilhas e na página geral da Serra Catarinense — pagando por cada slot separadamente. Com 300 páginas a 60% de ocupação precisamos de ~1.800 slots, mas com uma média de 2–3 páginas por negócio isso equivale a apenas ~700–900 negócios únicos — uma fração dos ~2.880 no mercado." data-en="<strong>Why the market is more than enough:</strong> We sell slots per page — not per business globally. A pousada in Urubici can appear simultaneously on the main Urubici page, the Morro da Igreja page, the trails page, and the Serra Catarinense overview — paying per slot separately. At 300 pages with 60% occupancy we need ~1,800 slots, but at an average of 2–3 pages per business that's only ~700–900 unique businesses — a fraction of the ~2,880 in the market."><strong>Warum der Markt mehr als genug ist:</strong> Wir verkaufen Slots pro Seite — nicht pro Betrieb global. Eine Pousada in Urubici kann gleichzeitig auf 4–5 verschiedenen Seiten erscheinen und zahlt pro Slot. Bei 300 Seiten mit 60% Auslastung brauchen wir ~1.800 Slots — aber bei Ø 2–3 Seiten pro Betrieb sind das nur ~700–900 unique Betriebe. Ein Bruchteil der ~2.880 im Markt.</div>
   </div>
 </section>
 
@@ -1704,43 +2993,90 @@ h3.subsection-title {
 <!-- ========== 5. LISTING-STUFEN ========== -->
 <section class="section" id="tiers">
   <div class="section-wide fade-in">
-    <div class="section-number" data-de="04 — Produkt" data-pt="04 — Produto">04 — Produkt</div>
-    <h2 class="section-title" data-de="Listing-Stufen" data-pt="Planos de Listagem">Listing-Stufen</h2>
+    <div class="section-number" data-de="04 — Produkt" data-pt="04 — Produto">04 — Produto</div>
+    <h2 class="section-title" data-de="Listing-Stufen & Placements" data-pt="Planos de Listagem & Placements">Listing-Stufen & Placements</h2>
+    <p class="section-subtitle" data-de="Jeder Betrieb kauft einen Placement-Slot pro Seite — und kann auf mehreren Seiten gleichzeitig erscheinen. Pro Seite gibt es je 5 Slots für Unterkunft und 5 für Gastronomia, verteilt auf drei Sichtbarkeitszonen." data-pt="Cada negócio compra um slot de placement por página — e pode aparecer em várias páginas ao mesmo tempo. Por página há 5 slots para hospedagem e 5 para gastronomia, distribuídos em três zonas de visibilidade." data-en="Each business buys a placement slot per page — and can appear on multiple pages simultaneously. Each page has 5 slots for accommodation and 5 for gastronomy, across three visibility zones.">Jeder Betrieb kauft einen Placement-Slot pro Seite — und kann auf mehreren Seiten gleichzeitig erscheinen. Pro Seite: 5 Slots Unterkunft + 5 Slots Gastronomia, verteilt auf drei Sichtbarkeitszonen.</p>
+
+    <!-- PAGE ANATOMY VISUAL -->
+    <div class="page-anatomy">
+      <div class="page-anatomy-label" data-de="Aufbau einer Eco Sul Destination-Seite" data-pt="Estrutura de uma página de destino Eco Sul" data-en="Anatomy of an Eco Sul destination page">Aufbau einer Eco Sul Destination-Seite</div>
+      <div class="page-anatomy-mock">
+        <div class="anatomy-block anatomy-article">
+          <div class="anatomy-block-label" data-de="Artikeltext" data-pt="Texto do artigo">Artikeltext</div>
+          <div class="anatomy-lines">
+            <div class="aline"></div><div class="aline"></div><div class="aline aline-short"></div>
+          </div>
+          <div class="anatomy-inline-tag">
+            <span class="anatomy-badge anatomy-badge-premium" data-de="Premium — Inline-Erwähnung im Fließtext" data-pt="Premium — Menção inline no texto">Premium — Inline im Fließtext</span>
+          </div>
+          <div class="anatomy-lines">
+            <div class="aline"></div><div class="aline aline-short"></div><div class="aline"></div>
+          </div>
+        </div>
+        <div class="anatomy-block anatomy-featured">
+          <div class="anatomy-badge anatomy-badge-premium" data-de="✦ Premium Partner — Top-Karte mit Fotos + Buchung + max. Sichtbarkeit (1 Slot/Kategorie)" data-pt="✦ Parceiro Premium — Card top com fotos + reserva + max. visibilidade (1 slot/categoria)">✦ Premium — Top-Karte (1 Slot)</div>
+        </div>
+        <div class="anatomy-block anatomy-destaque-row">
+          <div class="anatomy-block-half">
+            <div class="anatomy-badge anatomy-badge-destaque" data-de="Destaque — Karte mit Foto + Buchung (2 Slots/Kategorie)" data-pt="Destaque — Card com foto + reserva (2 slots/categoria)">Destaque (Slot 2)</div>
+          </div>
+          <div class="anatomy-block-half">
+            <div class="anatomy-badge anatomy-badge-destaque">Destaque (Slot 3)</div>
+          </div>
+        </div>
+        <div class="anatomy-block anatomy-basic-row">
+          <div class="anatomy-block-third">
+            <div class="anatomy-badge anatomy-badge-basic" data-de="Básico — Name, Kontakt, Map (2 Slots/Kategorie)" data-pt="Básico — Nome, contato, mapa (2 slots/categoria)">Básico (Slot 4)</div>
+          </div>
+          <div class="anatomy-block-third">
+            <div class="anatomy-badge anatomy-badge-basic">Básico (Slot 5)</div>
+          </div>
+          <div class="anatomy-block-third anatomy-note" data-de="× 2 Kategorien (Unterkunft + Gastronomia) = 10 Slots/Seite" data-pt="× 2 categorias (hospedagem + gastronomia) = 10 slots/página">× 2 Kategorien = 10 Slots/Seite</div>
+        </div>
+      </div>
+    </div>
 
     <div class="tier-grid">
       <!-- Básico -->
       <div class="card">
         <span class="card-badge badge-basic">Básico</span>
-        <div class="card-price">R$89 <span>/mês</span></div>
+        <div class="card-price">R$89 <span>/mês · pro Seite</span></div>
+        <div class="tier-placement-zone" data-de="📍 Zone: Listenbereich (unten)" data-pt="📍 Zona: Listagem (final da página)">📍 Zone: Listenbereich (unten)</div>
         <ul class="card-features">
-          <li data-de="Basisprofil" data-pt="Perfil básico">Basisprofil</li>
+          <li data-de="Name, Kategorie, Kontakt" data-pt="Nome, categoria, contato">Name, Kategorie, Kontakt</li>
           <li data-de="Kartenmarkierung" data-pt="Marcação no mapa">Kartenmarkierung</li>
-          <li data-de="Kategorie & Kontakt" data-pt="Categoria & Contato">Kategorie & Kontakt</li>
-          <li data-de="Kein Buchungstool" data-pt="Sem ferramenta de reserva">Kein Buchungstool</li>
+          <li data-de="WhatsApp / Website-Link" data-pt="WhatsApp / link do site">WhatsApp / Website-Link</li>
+          <li data-de="2 Slots pro Kategorie pro Seite" data-pt="2 slots por categoria por página">2 Slots pro Kategorie/Seite</li>
+          <li data-de="Kein Buchungstool, kein Foto" data-pt="Sem ferramenta de reserva, sem foto" style="opacity:0.6">Kein Buchungstool, kein Foto</li>
         </ul>
       </div>
 
       <!-- Destaque -->
       <div class="card card-highlight">
+        <span class="badge-recommended" data-de="Empfohlen" data-pt="Recomendado" data-en="Recommended">Empfohlen</span>
         <span class="card-badge badge-destaque">Destaque</span>
-        <div class="card-price">R$249 <span>/mês</span></div>
+        <div class="card-price">R$249 <span>/mês · pro Seite</span></div>
+        <div class="tier-placement-zone" data-de="📍 Zone: Featured-Karte (Mitte der Seite)" data-pt="📍 Zona: Card em destaque (meio da página)">📍 Zone: Featured-Karte (Mitte)</div>
         <ul class="card-features">
-          <li data-de="Erweitertes Profil" data-pt="Perfil expandido">Erweitertes Profil</li>
-          <li data-de="Fotos & Bewertungen" data-pt="Fotos & Avaliações">Fotos & Bewertungen</li>
-          <li data-de="Buchungstool inklusive" data-pt="Ferramenta de reserva incluída">Buchungstool inklusive</li>
-          <li data-de="10% Kommission" data-pt="10% comissão">10% Kommission</li>
+          <li data-de="Profilkarte mit Fotos" data-pt="Card de perfil com fotos">Profilkarte mit Fotos</li>
+          <li data-de="Bewertungen sichtbar" data-pt="Avaliações visíveis">Bewertungen sichtbar</li>
+          <li data-de="Buchungstool + 10% Kommission" data-pt="Ferramenta de reserva + 10% comissão">Buchungstool + 10% Kommission</li>
+          <li data-de="Direktlink zu WhatsApp / Buchung" data-pt="Link direto WhatsApp / reserva">Direktlink zu WhatsApp / Buchung</li>
+          <li data-de="2 Slots pro Kategorie pro Seite" data-pt="2 slots por categoria por página">2 Slots pro Kategorie/Seite</li>
         </ul>
       </div>
 
       <!-- Premium -->
       <div class="card">
         <span class="card-badge badge-premium">Premium</span>
-        <div class="card-price">R$490 <span>/mês</span></div>
+        <div class="card-price">R$490 <span>/mês · pro Seite</span></div>
+        <div class="tier-placement-zone" style="border-color:var(--gold);color:var(--gold-dark)" data-de="📍 Zone: Fließtext + Top-Karte (maximale Sichtbarkeit)" data-pt="📍 Zona: Texto do artigo + Card topo (visibilidade máxima)">📍 Zone: Fließtext + Top-Karte</div>
         <ul class="card-features">
-          <li data-de="Highlight-Platzierung" data-pt="Posicionamento destacado">Highlight-Platzierung</li>
-          <li data-de="Selo-Priorität" data-pt="Prioridade Selo">Selo-Priorität</li>
-          <li data-de="Advertorial inklusive" data-pt="Advertorial incluído">Advertorial inklusive</li>
-          <li data-de="5% oder 0% Kommission" data-pt="5% ou 0% comissão">5% oder 0% Kommission</li>
+          <li data-de="Natürliche Erwähnung im Artikeltext" data-pt="Menção natural no texto do artigo"><strong data-de="Inline-Platzierung im Fließtext" data-pt="Placement inline no texto">Inline-Platzierung im Fließtext</strong></li>
+          <li data-de="Top-Karte über allen anderen Partnern" data-pt="Card no topo, acima de todos os parceiros">Top-Karte über allen anderen Partnern</li>
+          <li data-de="Fotos, Bewertungen, Buchungstool" data-pt="Fotos, avaliações, ferramenta de reserva">Fotos, Bewertungen, Buchungstool</li>
+          <li data-de="5% Kommission (oder 0% bei Jahresvertrag)" data-pt="5% comissão (ou 0% no contrato anual)">5% Kommission (0% Jahresvertrag)</li>
+          <li data-de="1 Slot pro Kategorie pro Seite — exklusiv" data-pt="1 slot por categoria por página — exclusivo">1 Slot pro Kategorie/Seite — exklusiv</li>
         </ul>
       </div>
     </div>
@@ -1800,44 +3136,103 @@ h3.subsection-title {
       <table>
         <thead>
           <tr>
-            <th></th>
-            <th data-de="Jahr 1" data-pt="Ano 1">Jahr 1</th>
-            <th data-de="Jahr 2" data-pt="Ano 2">Jahr 2</th>
-            <th data-de="Jahr 3" data-pt="Ano 3">Jahr 3</th>
+            <th data-de="Phase" data-pt="Fase" data-en="Phase">Phase</th>
+            <th data-de="Zeitraum" data-pt="Período" data-en="Period">Zeitraum</th>
+            <th data-de="Seiten" data-pt="Páginas" data-en="Pages">Seiten</th>
+            <th data-de="Besucher/Monat" data-pt="Visitantes/mês" data-en="Visitors/month">Besucher/Monat</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td data-de="Marktanteil" data-pt="Participação de mercado">Marktanteil</td>
-            <td>2%</td><td>6%</td><td>12%</td>
+            <td style="font-weight:600;color:var(--green-900)" data-de="Phase 1" data-pt="Fase 1">Phase 1</td>
+            <td data-de="Monate 1–6" data-pt="Meses 1–6" data-en="Months 1–6">Monate 1–6</td>
+            <td>50–100</td>
+            <td>5.000–15.000</td>
+          </tr>
+          <tr class="phase-v2-trigger">
+            <td style="font-weight:600;color:var(--green-900)" data-de="Phase 2" data-pt="Fase 2">Phase 2</td>
+            <td data-de="Monate 7–12" data-pt="Meses 7–12" data-en="Months 7–12">Monate 7–12</td>
+            <td>150–200</td>
+            <td data-de="20.000–40.000 → V2 Aktivierung" data-pt="20.000–40.000 → Ativação V2" data-en="20,000–40,000 → V2 Activation">20.000–40.000 → V2 Aktivierung</td>
           </tr>
           <tr>
-            <td data-de="Ø Ranking" data-pt="Ranking médio">Ø Ranking</td>
-            <td data-de="Seite 1–2" data-pt="Página 1–2">Seite 1–2</td>
-            <td data-de="Mitte Seite 1" data-pt="Meio Página 1">Mitte Seite 1</td>
-            <td>Top 5</td>
+            <td style="font-weight:600;color:var(--green-900)" data-de="Phase 3" data-pt="Fase 3">Phase 3</td>
+            <td data-de="Jahr 2" data-pt="Ano 2" data-en="Year 2">Jahr 2</td>
+            <td>300+</td>
+            <td>60.000–120.000</td>
           </tr>
           <tr>
-            <td data-de="Besucher/Monat" data-pt="Visitantes/mês">Besucher/Monat</td>
-            <td>~7.900</td><td>~26.400</td><td>~59.000</td>
-          </tr>
-          <tr>
-            <td data-de="Besucher/Jahr" data-pt="Visitantes/ano">Besucher/Jahr</td>
-            <td>~94.800</td><td>~317.000</td><td>~707.000</td>
-          </tr>
-          <tr>
-            <td data-de="Buchungen/Jahr (0,7%)" data-pt="Reservas/ano (0,7%)">Buchungen/Jahr (0,7%)</td>
-            <td>~663</td><td>~2.219</td><td>~4.949</td>
-          </tr>
-          <tr>
-            <td data-de="Neue E-Mail-Kontakte/Jahr" data-pt="Novos contatos e-mail/ano">Neue E-Mail-Kontakte/Jahr</td>
-            <td>~3.300</td><td>~11.000</td><td>~24.700</td>
+            <td style="font-weight:600;color:var(--green-900)" data-de="Phase 4" data-pt="Fase 4">Phase 4</td>
+            <td data-de="Jahr 3–4" data-pt="Anos 3–4" data-en="Years 3–4">Jahr 3–4</td>
+            <td>600+</td>
+            <td>200.000+</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="callout" data-de="<strong>Konservative Annahmen:</strong> CTR-Benchmarks basieren auf Sistrix 2026 (Position 1 = 28,5% CTR). Die Konversionsrate von 0,7% ist bewusst konservativ — der Branchendurchschnitt für Travel liegt bei 1,8–3,6%." data-pt="<strong>Premissas conservadoras:</strong> Benchmarks de CTR baseados na Sistrix 2026 (Posição 1 = 28,5% CTR). A taxa de conversão de 0,7% é intencionalmente conservadora — a média do setor de viagens é de 1,8–3,6%."><strong>Konservative Annahmen:</strong> CTR-Benchmarks basieren auf Sistrix 2026 (Position 1 = 28,5% CTR). Die Konversionsrate von 0,7% ist bewusst konservativ — der Branchendurchschnitt für Travel liegt bei 1,8–3,6%.</div>
+    <div class="callout" data-de="<strong>Der einzige Bremsfaktor:</strong> Der einzige Faktor, der dieses Wachstum verlangsamen kann, ist die Zeit, die Google benötigt, um einer neuen Domain Autorität zu verleihen — typischerweise 6–12 Monate. Danach wächst der Traffic exponentiell. CTR-Benchmarks: Sistrix 2026 (Position 1 = 28,5% CTR). Konversionsrate 2% ist konservativ — der Branchendurchschnitt für Travel liegt bei 1,8–3,6%." data-pt="<strong>O único fator limitante:</strong> O único fator que pode desacelerar esse crescimento é o tempo que o Google precisa para conferir autoridade a um novo domínio — tipicamente 6–12 meses. Depois disso, o tráfego cresce exponencialmente. Benchmarks CTR: Sistrix 2026 (Posição 1 = 28,5% CTR). Taxa de conversão de 2% é conservadora — a média do setor de viagens é 1,8–3,6%." data-en="<strong>The only brake:</strong> The only factor that can slow this growth is the time Google needs to grant authority to a new domain — typically 6–12 months. After that, traffic grows exponentially. CTR benchmarks: Sistrix 2026 (Position 1 = 28.5% CTR). 2% conversion rate is conservative — travel industry average is 1.8–3.6%."><strong>Der einzige Bremsfaktor:</strong> Der einzige Faktor, der dieses Wachstum verlangsamen kann, ist die Zeit, die Google benötigt, um einer neuen Domain Autorität zu verleihen — typischerweise 6–12 Monate. Danach wächst der Traffic exponentiell. CTR-Benchmarks: Sistrix 2026 (Position 1 = 28,5% CTR). Konversionsrate 2% ist konservativ — der Branchendurchschnitt für Travel liegt bei 1,8–3,6%.</div>
+  </div>
+</section>
+
+<hr class="section-separator">
+
+<!-- ========== LIVE-BEISPIELE ========== -->
+<section class="section" id="examples">
+  <div class="section-inner fade-in">
+    <div class="section-number" data-de="05b — Live-Beispiele" data-pt="05b — Exemplos ao Vivo">05b — Live-Beispiele</div>
+    <h2 class="section-title" data-de="Die Plattform ist bereits live" data-pt="A Plataforma Já Está no Ar">Die Plattform ist bereits live</h2>
+    <p class="section-subtitle" data-de="Seit du mir geschrieben hast, dass du Unternehmer werden willst, habe ich in den letzten Tagen intensiv nachgedacht — und einfach angefangen. Die Plattform ist live. Die ersten Guides sind online. Die ersten Partner sind drin. Schau dir die beiden Seiten unten an — und scroll bis ganz nach unten. Dort siehst du bereits, wie eine echte Partner-Platzierung aussieht." data-pt="Desde que você me disse que quer ser empreendedor, passei os últimos dias pensando muito nisso — e simplesmente comecei. A plataforma está no ar. Os primeiros guias estão publicados. Os primeiros parceiros estão dentro. Abre as duas páginas abaixo — e vai até o final. Lá você já vê como funciona na prática uma plataforma de parceiro real.">Seit du mir geschrieben hast, dass du Unternehmer werden willst, habe ich in den letzten Tagen intensiv nachgedacht — und einfach angefangen. Die Plattform ist live. Die ersten Guides sind online. Die ersten Partner sind drin. Schau dir die beiden Seiten unten an — und scroll bis ganz nach unten. Dort siehst du bereits, wie eine echte Partner-Platzierung aussieht.</p>
+
+    <div class="scroll-hint-banner" data-de="👇 Öffne eine der Seiten und scroll bis ganz unten — dort siehst du die Partner-Platzierungen in Aktion." data-pt="👇 Abre uma das páginas e vai até o final — lá você vê os placements dos parceiros em ação.">👇 Öffne eine der Seiten und scroll bis ganz unten — dort siehst du die Partner-Platzierungen in Aktion.</div>
+
+    <div class="example-cards">
+
+      <!-- Karte 1: Urubici -->
+      <a class="example-card" href="https://eco-sul-ecoturismo.netlify.app/guia/urubici-o-que-fazer-guia-completo/" target="_blank" rel="noopener">
+        <div class="example-card-header">
+          <div class="example-card-title">Guia Urubici — Serra Catarinense</div>
+          <div class="example-card-open" aria-label="In neuem Tab öffnen">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 2H2a1 1 0 00-1 1v11a1 1 0 001 1h11a1 1 0 001-1V10M10 2h4v4M14 2L8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="example-card-subtitle">o que fazer · trilhas · neve · gastronomia</div>
+        <span class="example-card-badge example-card-badge--gold" data-de="Parceiro Premium ✓" data-pt="Parceiro Premium ✓">Parceiro Premium ✓</span>
+        <p class="example-card-text" data-de="Kompletter Reiseführer: Morro da Igreja, Cachoeira do Avencal, Serra do Rio do Rastro — mit Premium-Partner Bulawayo Lodge (9.5★ Booking.com)" data-pt="Guia completo: Morro da Igreja, Cachoeira do Avencal, Serra do Rio do Rastro — com parceiro premium Bulawayo Lodge (9.5★ Booking.com)">Kompletter Reiseführer: Morro da Igreja, Cachoeira do Avencal, Serra do Rio do Rastro — mit Premium-Partner Bulawayo Lodge (9.5★ Booking.com)</p>
+      </a>
+
+      <!-- Karte 2: Prudentópolis -->
+      <a class="example-card" href="https://eco-sul-ecoturismo.netlify.app/guia/cachoeira-mariquinha-prudentopolis-guia/" target="_blank" rel="noopener">
+        <div class="example-card-header">
+          <div class="example-card-title">Guia Prudentópolis — Cachoeiras do Paraná</div>
+          <div class="example-card-open" aria-label="In neuem Tab öffnen">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 2H2a1 1 0 00-1 1v11a1 1 0 001 1h11a1 1 0 001-1V10M10 2h4v4M14 2L8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="example-card-subtitle">100+ cachoeiras · herança ucraniana · natureza</div>
+        <p class="example-card-text" data-de="Cachoeira Mariquinha (90m), Salto São João (190m), ukrainisches Kulturerbe — mit Premium-Partner Camping Portal dos Campos" data-pt="Cachoeira Mariquinha (90m), Salto São João (190m), herança ucraniana — com parceiro Premium Camping Portal dos Campos">Cachoeira Mariquinha (90m), Salto São João (190m), ukrainisches Kulturerbe — mit Premium-Partner Camping Portal dos Campos</p>
+      </a>
+
+      <!-- Karte 3: Dashboard -->
+      <a class="example-card" href="https://eco-sul-ecoturismo.netlify.app/dashboard.html" target="_blank" rel="noopener">
+        <div class="example-card-header">
+          <div class="example-card-title" data-de="Projekt-Dashboard" data-pt="Dashboard do Projeto">Projekt-Dashboard</div>
+          <div class="example-card-open" aria-label="In neuem Tab öffnen">
+            <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 2H2a1 1 0 00-1 1v11a1 1 0 001 1h11a1 1 0 001-1V10M10 2h4v4M14 2L8 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+        <div class="example-card-subtitle">métricas · tráfego · parceiros</div>
+        <span class="example-card-badge example-card-badge--green" data-de="Passwort: ecosul" data-pt="Senha: ecosul">Passwort: ecosul</span>
+        <p class="example-card-text" data-de="Live-Metriken: Traffic, aktive Partner, Seiten, Konversionen" data-pt="Métricas ao vivo: tráfego, parceiros ativos, páginas, conversões">Live-Metriken: Traffic, aktive Partner, Seiten, Konversionen</p>
+      </a>
+
+    </div>
   </div>
 </section>
 
@@ -1849,13 +3244,37 @@ h3.subsection-title {
     <div class="section-number" data-de="06 — Vertrieb" data-pt="06 — Vendas">06 — Vertrieb</div>
     <h2 class="section-title" data-de="Vertriebsstrategie" data-pt="Estratégia de Vendas">Vertriebsstrategie</h2>
 
+    <!-- Kernprinzip-Block -->
+    <div class="principle-block">
+      <div class="principle-col">
+        <div class="principle-label" data-de="Was Eco Sul ist" data-pt="O que é a Eco Sul">Was Eco Sul ist</div>
+        <div class="principle-statement" data-de="Eine Informationsplattform, die Traffic anzieht" data-pt="Uma plataforma de informação que atrai tráfego">Eine Informationsplattform, die Traffic anzieht</div>
+      </div>
+      <div class="principle-arrow" aria-hidden="true">→</div>
+      <div class="principle-col">
+        <div class="principle-label" data-de="Wie wir damit Geld verdienen" data-pt="Como ganhamos dinheiro com isso">Wie wir damit Geld verdienen</div>
+        <div class="principle-statement" data-de="Durch Listings. Und später durch Buchungen." data-pt="Através de Listings. E depois de reservas.">Durch Listings. Und später durch Buchungen.</div>
+      </div>
+    </div>
+
     <h3 class="subsection-title" data-de="4-Stufen-Vertriebsprozess" data-pt="Processo de Vendas em 4 Etapas" data-en="4-Step Sales Process" data-es="Proceso de Ventas en 4 Pasos">4-Stufen-Vertriebsprozess</h3>
 
     <div class="steps-grid">
       <div class="step-card">
         <div class="step-number">1</div>
         <div class="step-title" data-de="Erstkontakt" data-pt="Primeiro Contato" data-en="First Contact" data-es="Primer Contacto">Erstkontakt</div>
-        <div class="step-desc" data-de="E-Mail und/oder WhatsApp — der Link zur Website wird geschickt, das Konzept und die Plattform werden vorgestellt." data-pt="E-mail e/ou WhatsApp — o link do site é enviado, o conceito e a plataforma são apresentados." data-en="Email and/or WhatsApp — the website link is sent, the concept and platform are presented." data-es="Email y/o WhatsApp — se envía el enlace del sitio web, se presenta el concepto y la plataforma.">E-Mail und/oder WhatsApp — der Link zur Website wird geschickt, das Konzept und die Plattform werden vorgestellt.</div>
+        <div class="step-desc" data-de="E-Mail und/oder WhatsApp — Link zur Plattform + kurze Vorstellung des Konzepts. Das Argument passt sich der Phase an:" data-pt="E-mail e/ou WhatsApp — link da plataforma + apresentação rápida do conceito. O argumento se adapta à fase:" data-en="Email and/or WhatsApp — platform link + quick concept intro. The pitch adapts to the phase:">E-Mail und/oder WhatsApp — Link zur Plattform + kurze Vorstellung. Das Argument passt sich der Phase an:</div>
+
+        <div class="step-phase-split">
+          <div class="step-phase">
+            <div class="step-phase-label" data-de="Phase 1 — noch kein Ranking" data-pt="Fase 1 — sem ranking ainda" data-en="Phase 1 — no ranking yet">Phase 1 — noch kein Ranking</div>
+            <div class="step-phase-text" data-de="Early Mover Advantage verkaufen: „Wir sind gerade in deiner Region am Starten. Sicher dir jetzt deinen Slot — bevor der Artikel rankt und die Plätze weg sind. Wer zuerst drin ist, zahlt weniger und steht oben."" data-pt="Vender o Early Mover Advantage: „Estamos começando agora na sua região. Garanta seu slot agora — antes do artigo ranquear e as vagas acabarem. Quem entra primeiro paga menos e aparece no topo."" data-en="Sell the Early Mover Advantage: &ldquo;We're just launching in your area. Secure your slot now — before the article ranks and spots are gone. First in pays less and sits at the top.&rdquo;">„Wir starten gerade in deiner Region. Sicher dir deinen Slot jetzt — bevor der Artikel rankt und die Plätze weg sind."</div>
+          </div>
+          <div class="step-phase step-phase--data">
+            <div class="step-phase-label step-phase-label--data" data-de="Phase 2 — mit echten Zahlen" data-pt="Fase 2 — com números reais" data-en="Phase 2 — with real data">Phase 2 — mit echten Zahlen</div>
+            <div class="step-phase-text" data-de="Traffic als Verkaufsargument: „Im letzten Monat haben 450 Menschen genau nach dem gesucht, was du anbietest — und sind auf unserem Artikel gelandet. Was würde es dir bedeuten, von diesen 450 Leuten gesehen zu werden?" Kein abstraktes Versprechen. Eine Zahl." data-pt="Tráfego como argumento de venda: „No mês passado, 450 pessoas pesquisaram exatamente o que você oferece — e chegaram no nosso artigo. O que significaria para você ser visto por essas 450 pessoas?" Sem promessa abstrata. Um número." data-en="Traffic as the pitch: &ldquo;Last month 450 people searched for exactly what you offer — and landed on our article. What would it mean to you to be seen by those 450 people?&rdquo; No abstract promise. One number.">„Im letzten Monat haben 450 Menschen genau nach dem gesucht, was du anbietest — und sind auf unserem Artikel gelandet. Was würde es dir bedeuten, von diesen 450 Leuten gesehen zu werden?"</div>
+          </div>
+        </div>
       </div>
       <div class="step-card">
         <div class="step-number">2</div>
@@ -1874,7 +3293,14 @@ h3.subsection-title {
       </div>
     </div>
 
-    <h3 class="subsection-title" data-de="4 Skalierungsphasen" data-pt="4 Fases de Escalação" data-en="4 Scaling Phases" data-es="4 Fases de Escalamiento">4 Skalierungsphasen</h3>
+    <h3 class="subsection-title" data-de="Skalierungsphasen" data-pt="Fases de Escalação" data-en="Scaling Phases">Skalierungsphasen</h3>
+
+    <!-- DAUERHAFTER OUTREACH — läuft parallel zu allen Phasen -->
+    <div class="always-on-banner">
+      <div class="always-on-label" data-de="Dauerhaft · ab Tag 1 · parallel zu allen Phasen" data-pt="Permanente · desde o Dia 1 · paralela a todas as fases" data-en="Always-on · from Day 1 · runs parallel to all phases">Dauerhaft · ab Tag 1 · parallel zu allen Phasen</div>
+      <div class="always-on-title" data-de="Permanenter Outreach — alles, was nicht bei drei auf dem Baum ist" data-pt="Outreach Permanente — tudo que não fugir a tempo" data-en="Always-On Outreach — everything that doesn't run away fast enough">Permanenter Outreach — alles, was nicht bei drei auf dem Baum ist</div>
+      <div class="always-on-desc" data-de="Neben allen strukturierten Phasen läuft ein dauerhafter, opportunistischer Outreach: Jede Pousada, jedes Restaurant, jeder Camping-Platz, jede Vinícola, jeder Ecolodge der irgendwie in unser Thema fällt und gerade über den Weg läuft — wird angeschrieben. Kein Pitch-Deck, kein Meeting nötig. Link raus, Konzept kurz erklärt, Slot angeboten. Wer ja sagt, ist drin. Wer nein sagt, kommt wieder wenn der Artikel rankt." data-pt="Além de todas as fases estruturadas, roda um outreach permanente e oportunístico: toda pousada, restaurante, camping, vinícola, ecolodge que de alguma forma se encaixa no nosso tema e aparece no caminho — recebe mensagem. Sem pitch deck, sem reunião. Link enviado, conceito explicado brevemente, slot oferecido. Quem diz sim, entra. Quem diz não, volta quando o artigo ranquear." data-en="Alongside all structured phases, a permanent opportunistic outreach runs continuously: every pousada, restaurant, campsite, winery, ecolodge that remotely fits our theme and crosses our path — gets contacted. No deck, no meeting. Link sent, concept explained briefly, slot offered. Yes = in. No = they'll come back when the article ranks.">Neben allen strukturierten Phasen läuft ein dauerhafter, opportunistischer Outreach: Jede Pousada, jedes Restaurant, jeder Camping-Platz, jede Vinícola — wenn sie irgendwie passt und gerade über den Weg läuft, wird sie angeschrieben. Kein Deck, kein Meeting. Link raus, Slot angeboten. Wer ja sagt, ist drin. Wer nein sagt, kommt zurück wenn der Artikel rankt.</div>
+    </div>
 
     <div class="phases-grid">
       <div class="phase-card">
@@ -1900,6 +3326,11 @@ h3.subsection-title {
     </div>
 
     <div class="callout" data-de="<strong>Entscheidender Vorteil:</strong> Die Betriebe, die wir verkaufen möchten, sind kuratiert für SEO vorab gelistet. Der Vertrieb zeigt die fertige Plattform mit echtem Content — nicht ein Versprechen." data-pt="<strong>Vantagem decisiva:</strong> Os negócios que queremos vender estão curados e pré-listados para SEO. A equipe de vendas mostra a plataforma pronta com conteúdo real — não uma promessa." data-en="<strong>Key advantage:</strong> The businesses we want to sell are curated and pre-listed for SEO. The sales team shows the live platform with real content — not a promise." data-es="<strong>Ventaja clave:</strong> Los negocios que queremos vender están curados y pre-listados para SEO. El equipo de ventas muestra la plataforma en vivo con contenido real — no una promesa."><strong>Entscheidender Vorteil:</strong> Die Betriebe, die wir verkaufen möchten, sind kuratiert für SEO vorab gelistet. Der Vertrieb zeigt die fertige Plattform mit echtem Content — nicht ein Versprechen.</div>
+
+    <div class="sales-quote-callout">
+      <p class="sales-quote-text" data-de="Wir verkaufen keine abstrakte Sichtbarkeit. Wir zeigen eine Zahl: <em>„Im letzten Monat haben 4.500 Menschen die Cachoeira Mariquinha gesucht. Willst du einer der 5 Partner sein, die ihnen angezeigt werden?"</em> — Das kann kein Instagram-Ad." data-pt="Não vendemos visibilidade abstrata. Mostramos um número: <em>„No mês passado, 4.500 pessoas pesquisaram a Cachoeira Mariquinha. Você quer ser um dos 5 parceiros que aparecem pra elas?"</em> — Nenhum anúncio no Instagram consegue dizer isso." data-en="We don't sell abstract visibility. We show a number: <em>\"Last month, 4,500 people searched for Cachoeira Mariquinha. Do you want to be one of the 5 partners shown to them?\"</em> — No Instagram ad can say that.">Wir verkaufen keine abstrakte Sichtbarkeit. Wir zeigen eine Zahl: <em>„Im letzten Monat haben 4.500 Menschen die Cachoeira Mariquinha gesucht. Willst du einer der 5 Partner sein, die ihnen angezeigt werden?"</em> — Das kann kein Instagram-Ad.</p>
+      <p class="sales-quote-note" data-de="Echte Suchdaten · Messbare Sichtbarkeit · Kein Versprechen" data-pt="Dados de busca reais · Visibilidade mensurável · Sem promessas" data-en="Real search data · Measurable visibility · No empty promises">Echte Suchdaten · Messbare Sichtbarkeit · Kein Versprechen</p>
+    </div>
   </div>
 </section>
 
@@ -1911,98 +3342,375 @@ h3.subsection-title {
     <div class="section-number" data-de="07 — Keywords" data-pt="07 — Keywords" data-en="07 — Keywords" data-es="07 — Keywords">07 — Keywords</div>
     <h2 class="section-title" data-de="SEO-Keyword-Strategie" data-pt="Estratégia de Keywords SEO" data-en="SEO Keyword Strategy" data-es="Estrategia de Keywords SEO">SEO-Keyword-Strategie</h2>
 
-    <p class="body-text" data-de="Eco Sul zielt auf vier Keyword-Cluster: primäre High-Volume-Keywords, Long-Tail-Keywords für schnelle Ranking-Gewinne, High-Intent Kombinations-Keywords (Unterkunft + Destination + Erlebnis) und eine systematische Content-Strategie." data-pt="A Eco Sul visa quatro clusters de keywords: keywords primárias de alto volume, long-tail keywords para ganhos rápidos de ranking, keywords de alta intenção combinadas (hospedagem + destino + experiência) e uma estratégia de conteúdo sistemática." data-en="Eco Sul targets four keyword clusters: primary high-volume keywords, long-tail keywords for quick ranking wins, high-intent combination keywords (accommodation + destination + experience), and a systematic content strategy." data-es="Eco Sul apunta a cuatro clusters de keywords: keywords primarias de alto volumen, long-tail keywords para ganancias rápidas de ranking, keywords combinadas de alta intención (alojamiento + destino + experiencia) y una estrategia de contenido sistemática.">Eco Sul zielt auf vier Keyword-Cluster: primäre High-Volume-Keywords, Long-Tail-Keywords für schnelle Ranking-Gewinne, High-Intent Kombinations-Keywords (Unterkunft + Destination + Erlebnis) und eine systematische Content-Strategie.</p>
+    <p class="body-text" data-de="Eco Sul zielt auf vier Sprachen gleichzeitig — und das bedeutet: In manchen Märkten existiert buchstäblich kein Konkurrent. Die Tabelle unten sortiert nach Konkurrenz-Niveau: erst die offenen Fenster, dann die hart umkämpften." data-pt="A Eco Sul mira quatro idiomas simultaneamente — e isso significa: em alguns mercados, literalmente não existe concorrente. A tabela abaixo está ordenada por nível de concorrência: primeiro as janelas abertas, depois as disputadas.">Eco Sul zielt auf vier Sprachen gleichzeitig — und das bedeutet: In manchen Märkten existiert buchstäblich kein Konkurrent. Die Tabelle unten sortiert nach Konkurrenz-Niveau: erst die offenen Fenster, dann die hart umkämpften.</p>
 
-    <h3 class="subsection-title" data-de="Primäre Keywords (Ziel: Position 1–3)" data-pt="Keywords Primárias (Objetivo: Posição 1–3)" data-en="Primary Keywords (Target: Position 1–3)" data-es="Keywords Primarias (Objetivo: Posición 1–3)">Primäre Keywords (Ziel: Position 1–3)</h3>
-
-    <div class="table-wrapper">
-      <table>
-        <thead>
-          <tr>
-            <th data-de="Keyword (BR)" data-pt="Keyword (BR)" data-en="Keyword (BR)" data-es="Keyword (BR)">Keyword (BR)</th>
-            <th data-de="Vol./Monat" data-pt="Vol./Mês" data-en="Vol./Month" data-es="Vol./Mes">Vol./Monat</th>
-            <th data-de="EN" data-pt="EN" data-en="EN" data-es="EN">EN</th>
-            <th data-de="DE" data-pt="DE" data-en="DE" data-es="DE">DE</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>ecoturismo sul do Brasil</td><td>2.400</td><td>ecotourism southern Brazil</td><td>Ökotourismus Südbrasilien</td></tr>
-          <tr><td>turismo rural Paraná</td><td>1.900</td><td>rural tourism Paraná</td><td>Landtourismus Paraná</td></tr>
-          <tr><td>turismo sustentável Brasil</td><td>3.600</td><td>sustainable tourism Brazil</td><td>nachhaltiger Tourismus Brasilien</td></tr>
-          <tr><td>rota do vinho Paraná</td><td>1.300</td><td>wine route Paraná</td><td>Weinroute Paraná</td></tr>
-          <tr><td>pousada ecológica sul</td><td>880</td><td>eco lodge southern Brazil</td><td>Öko-Lodge Südbrasilien</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3 class="subsection-title" data-de="Long-Tail Keywords (Schnelle Ranking-Gewinne)" data-pt="Keywords Long-Tail (Ganhos Rápidos de Ranking)" data-en="Long-Tail Keywords (Quick Ranking Wins)" data-es="Keywords Long-Tail (Ganancias Rápidas de Ranking)">Long-Tail Keywords (Schnelle Ranking-Gewinne)</h3>
+    <h3 class="subsection-title" data-de="Mehrsprachige Keyword-Übersicht (sortiert nach Chance)" data-pt="Visão Geral de Keywords Multilíngue (ordenado por oportunidade)" data-en="Multilingual Keyword Overview (sorted by opportunity)">Mehrsprachige Keyword-Übersicht (sortiert nach Chance)</h3>
 
     <div class="table-wrapper">
       <table>
         <thead>
           <tr>
-            <th data-de="Keyword (BR)" data-pt="Keyword (BR)">Keyword (BR)</th>
-            <th data-de="Vol./Monat" data-pt="Vol./Mês">Vol./Monat</th>
-            <th data-de="Schwierigkeit" data-pt="Dificuldade" data-en="Difficulty" data-es="Dificultad">Schwierigkeit</th>
+            <th data-de="Keyword" data-pt="Keyword">Keyword</th>
+            <th data-de="Sprache" data-pt="Idioma">Sprache</th>
+            <th data-de="Suchen/Monat" data-pt="Buscas/Mês" data-en="Searches/Month" data-es="Búsquedas/Mes">Suchen/Monat</th>
+            <th data-de="Konkurrenz" data-pt="Concorrência">Konkurrenz</th>
+            <th data-de="Traffic Pos. 1–3" data-pt="Tráfego Pos. 1–3">Traffic Pos. 1–3</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>turismo rural Rio Grande do Sul</td><td>720</td><td data-de="Niedrig" data-pt="Baixa" data-en="Low" data-es="Baja">Niedrig</td></tr>
-          <tr><td>enoturismo Serra Gaúcha</td><td>590</td><td data-de="Niedrig" data-pt="Baixa" data-en="Low" data-es="Baja">Niedrig</td></tr>
-          <tr><td>trilhas ecológicas Santa Catarina</td><td>480</td><td data-de="Niedrig" data-pt="Baixa" data-en="Low" data-es="Baja">Niedrig</td></tr>
-          <tr><td>roteiro ecoturismo Paraná</td><td>390</td><td data-de="Niedrig" data-pt="Baixa" data-en="Low" data-es="Baja">Niedrig</td></tr>
-          <tr><td>pousada sustentável serra catarinense</td><td>320</td><td data-de="Sehr niedrig" data-pt="Muito baixa" data-en="Very low" data-es="Muy baja">Sehr niedrig</td></tr>
-          <tr><td>fazenda orgânica visitação Paraná</td><td>260</td><td data-de="Sehr niedrig" data-pt="Muito baixa" data-en="Very low" data-es="Muy baja">Sehr niedrig</td></tr>
-          <tr><td>agroturismo sul do Brasil</td><td>210</td><td data-de="Sehr niedrig" data-pt="Muito baixa" data-en="Very low" data-es="Muy baja">Sehr niedrig</td></tr>
+          <!-- SEHR NIEDRIG / SEHR NIEDRIG -->
+          <tr>
+            <td style="font-weight:500">Urubici Brasilien</td>
+            <td><span class="lang-badge lang-badge--de">DE</span></td>
+            <td>200–600</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Sehr niedrig" data-pt="● Muito baixa">● Sehr niedrig</span></td>
+            <td>60–180</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">Wasserfälle Brasilien Süden</td>
+            <td><span class="lang-badge lang-badge--de">DE</span></td>
+            <td>500–1.500</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Sehr niedrig" data-pt="● Muito baixa">● Sehr niedrig</span></td>
+            <td>150–450</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">cascadas Paraná Brasil</td>
+            <td><span class="lang-badge lang-badge--es">ES</span></td>
+            <td>800–2.000</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Sehr niedrig" data-pt="● Muito baixa">● Sehr niedrig</span></td>
+            <td>240–600</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">ecoturismo sur Brasil</td>
+            <td><span class="lang-badge lang-badge--es">ES</span></td>
+            <td>1.200–2.500</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Sehr niedrig" data-pt="● Muito baixa">● Sehr niedrig</span></td>
+            <td>360–750</td>
+          </tr>
+          <!-- NIEDRIG -->
+          <tr>
+            <td style="font-weight:500">Cachoeira Mariquinha Prudentópolis</td>
+            <td><span class="lang-badge lang-badge--pt">PT</span></td>
+            <td>1.500–3.000</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Niedrig" data-pt="● Baixa">● Niedrig</span></td>
+            <td>450–900</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">cachoeiras Paraná</td>
+            <td><span class="lang-badge lang-badge--pt">PT</span></td>
+            <td>5.000–8.000</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Niedrig" data-pt="● Baixa">● Niedrig</span></td>
+            <td>1.500–2.400</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">ecoturismo sul do Brasil</td>
+            <td><span class="lang-badge lang-badge--pt">PT</span></td>
+            <td>2.000–3.500</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Niedrig" data-pt="● Baixa">● Niedrig</span></td>
+            <td>600–1.050</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">trilhas Santa Catarina</td>
+            <td><span class="lang-badge lang-badge--pt">PT</span></td>
+            <td>4.000–7.000</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Niedrig" data-pt="● Baixa">● Niedrig</span></td>
+            <td>1.200–2.100</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">ecotourism southern Brazil</td>
+            <td><span class="lang-badge lang-badge--en">EN</span></td>
+            <td>2.000–4.000</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Niedrig" data-pt="● Baixa">● Niedrig</span></td>
+            <td>600–1.200</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">waterfalls Paraná Brazil</td>
+            <td><span class="lang-badge lang-badge--en">EN</span></td>
+            <td>1.500–3.000</td>
+            <td><span class="competition-badge competition-badge--low" data-de="● Niedrig" data-pt="● Baixa">● Niedrig</span></td>
+            <td>450–900</td>
+          </tr>
+          <!-- MITTEL -->
+          <tr>
+            <td style="font-weight:500">o que fazer em Urubici</td>
+            <td><span class="lang-badge lang-badge--pt">PT</span></td>
+            <td>8.000–12.000</td>
+            <td><span class="competition-badge competition-badge--medium" data-de="◑ Mittel" data-pt="◑ Média">◑ Mittel</span></td>
+            <td>2.400–3.600</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">cataratas Iguazu Brasil</td>
+            <td><span class="lang-badge lang-badge--es">ES</span></td>
+            <td>5.000–10.000</td>
+            <td><span class="competition-badge competition-badge--medium" data-de="◑ Mittel" data-pt="◑ Média">◑ Mittel</span></td>
+            <td>1.500–3.000</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">que hacer Foz de Iguazu</td>
+            <td><span class="lang-badge lang-badge--es">ES</span></td>
+            <td>8.000–15.000</td>
+            <td><span class="competition-badge competition-badge--medium" data-de="◑ Mittel" data-pt="◑ Média">◑ Mittel</span></td>
+            <td>2.400–4.500</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">Iguazu Wasserfälle Brasilien</td>
+            <td><span class="lang-badge lang-badge--de">DE</span></td>
+            <td>3.000–6.000</td>
+            <td><span class="competition-badge competition-badge--medium" data-de="◑ Mittel" data-pt="◑ Média">◑ Mittel</span></td>
+            <td>900–1.800</td>
+          </tr>
+          <!-- HOCH -->
+          <tr>
+            <td style="font-weight:500">pousadas Gramado</td>
+            <td><span class="lang-badge lang-badge--pt">PT</span></td>
+            <td>15.000–25.000</td>
+            <td><span class="competition-badge competition-badge--high" data-de="● Hoch" data-pt="● Alta">● Hoch</span></td>
+            <td>4.500–7.500</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">o que fazer Foz do Iguaçu</td>
+            <td><span class="lang-badge lang-badge--pt">PT</span></td>
+            <td>20.000–35.000</td>
+            <td><span class="competition-badge competition-badge--high" data-de="● Hoch" data-pt="● Alta">● Hoch</span></td>
+            <td>6.000–10.500</td>
+          </tr>
+          <tr>
+            <td style="font-weight:500">Iguazu Falls Brazil side</td>
+            <td><span class="lang-badge lang-badge--en">EN</span></td>
+            <td>8.000–15.000</td>
+            <td><span class="competition-badge competition-badge--high" data-de="● Hoch" data-pt="● Alta">● Hoch</span></td>
+            <td>2.400–4.500</td>
+          </tr>
         </tbody>
       </table>
     </div>
 
-    <h3 class="subsection-title" data-de="High-Intent Kombinations-Keywords (Buchungsnähe)" data-pt="Keywords de Alta Intenção Combinadas (Próximo à Reserva)" data-en="High-Intent Combination Keywords (Near-Booking)" data-es="Keywords Combinadas de Alta Intención (Cerca de Reserva)">High-Intent Kombinations-Keywords (Buchungsnähe)</h3>
+    <!-- Opportunity Callout -->
+    <div class="opportunity-callout">
+      <p data-de="<strong>Das Fenster steht offen — aber nicht für immer.</strong> Der Hauptmarkt ist PT-BR — und genau da ist die Konkurrenz auf informationale Keywords wie &lsquo;o que fazer Urubici&rsquo; (5.400/Monat) noch <em>niedrig</em>. Das ändert sich, sobald jemand systematisch publiziert. DE/EN/ES sind kein Volumen-Play, sondern Differenzierung: kein einziger Wettbewerber auf Deutsch oder Spanisch — wer das rankt, rankt dauerhaft." data-pt="<strong>A janela está aberta — mas não para sempre.</strong> O mercado principal é PT-BR — e justamente lá a concorrência em keywords informacionais como &lsquo;o que fazer Urubici&rsquo; (5.400/mês) ainda é <em>baixa</em>. Isso muda assim que alguém publicar sistematicamente. DE/EN/ES não é jogo de volume, mas de diferenciação: nenhum concorrente em alemão ou espanhol — quem rankar isso, rankar para sempre."><strong>Das Fenster steht offen — aber nicht für immer.</strong> Der Hauptmarkt ist PT-BR — und genau da ist die Konkurrenz auf informationale Keywords wie &lsquo;o que fazer Urubici&rsquo; (5.400/Monat) noch <em>niedrig</em>. Das ändert sich, sobald jemand systematisch publiziert. DE/EN/ES sind kein Volumen-Play, sondern Differenzierung: kein einziger Wettbewerber auf Deutsch oder Spanisch — wer das rankt, rankt dauerhaft.</p>
+    </div>
 
-    <p class="body-text" data-de="Das größte SEO-Potenzial liegt in systematischen Kombinationen aus Unterkunftstyp + Destination + Erlebnis. Wer &lsquo;pousada Urubici&rsquo; oder &lsquo;hotel serra catarinense&rsquo; googelt, will buchen — nicht lesen. Für jede dieser Kombinationen erstellt Eco Sul eine optimierte Landingpage." data-pt="O maior potencial de SEO está em combinações sistemáticas de tipo de hospedagem + destino + experiência. Quem pesquisa &lsquo;pousada Urubici&rsquo; ou &lsquo;hotel serra catarinense&rsquo; quer reservar — não ler. Para cada combinação, a Eco Sul cria uma landing page otimizada." data-en="The biggest SEO potential lies in systematic combinations of accommodation type + destination + experience. Whoever googles &lsquo;pousada Urubici&rsquo; or &lsquo;hotel serra catarinense&rsquo; wants to book — not read. For each combination, Eco Sul creates an optimized landing page." data-es="El mayor potencial SEO está en combinaciones sistemáticas de tipo de alojamiento + destino + experiencia. Quien busca &lsquo;pousada Urubici&rsquo; u &lsquo;hotel serra catarinense&rsquo; quiere reservar — no leer. Para cada combinación, Eco Sul crea una landing page optimizada.">Das größte SEO-Potenzial liegt in systematischen Kombinationen aus Unterkunftstyp + Destination + Erlebnis. Wer &lsquo;pousada Urubici&rsquo; oder &lsquo;hotel serra catarinense&rsquo; googelt, will buchen — nicht lesen. Für jede dieser Kombinationen erstellt Eco Sul eine optimierte Landingpage.</p>
+    <h3 class="subsection-title" data-de="Content-Strategie: Aktivitäten, Entdeckungen, Erlebnisse" data-pt="Estratégia de Conteúdo: Atividades, Descobertas, Experiências" data-en="Content Strategy: Activities, Discoveries, Experiences" data-es="Estrategia de Contenido: Actividades, Descubrimientos, Experiencias">Content-Strategie: Aktivitäten, Entdeckungen, Erlebnisse</h3>
 
+    <p class="body-text" data-de="Eco Sul publiziert keine Unterkünfte-Listings — Eco Sul schreibt <strong>Destination-Guides</strong>: &lsquo;praias Bombinhas&rsquo; (12.100 Suchen/Monat, LOW competition), &lsquo;o que fazer Joinville&rsquo; (6.600, LOW), &lsquo;vinícolas Bento Gonçalves&rsquo; (8.100, MITTEL). Wer diese Seiten liest, plant gerade seinen Trip — und genau an dieser Stelle erscheinen unsere Premium-Partner (Pousadas, Restaurants, Tourenanbieter) als natürliche Empfehlung im Fließtext. <strong>Der Traffic-Kanal ist Content. Der Monetarisierungs-Kanal ist Placement.</strong>" data-pt="A Eco Sul não publica listagens de hospedagem — a Eco Sul escreve <strong>guias de destino</strong>: &lsquo;praias Bombinhas&rsquo; (12.100 buscas/mês, baixa concorrência), &lsquo;o que fazer Joinville&rsquo; (6.600, baixa), &lsquo;vinícolas Bento Gonçalves&rsquo; (8.100, média). Quem lê essas páginas está planejando sua viagem — e é exatamente aí que nossos parceiros Premium (pousadas, restaurantes, operadores) aparecem como recomendação natural no corpo do texto. <strong>O canal de tráfego é conteúdo. O canal de monetização é placement.</strong>" data-en="Eco Sul doesn't publish accommodation listings — Eco Sul writes <strong>destination guides</strong>: &lsquo;praias Bombinhas&rsquo; (12,100 searches/month, LOW competition), &lsquo;o que fazer Joinville&rsquo; (6,600, LOW), &lsquo;vinícolas Bento Gonçalves&rsquo; (8,100, MEDIUM). Whoever reads these pages is planning their trip — and this is exactly where our Premium partners (pousadas, restaurants, tour operators) appear as natural recommendations in the body text. <strong>The traffic channel is content. The monetization channel is placement.</strong>" data-es="Eco Sul no publica listados de hospedaje — Eco Sul escribe <strong>guías de destino</strong>: &lsquo;praias Bombinhas&rsquo; (12.100 búsquedas/mes, competencia BAJA), &lsquo;o que fazer Joinville&rsquo; (6.600, BAJA), &lsquo;vinícolas Bento Gonçalves&rsquo; (8.100, MEDIA). Quien lee estas páginas está planificando su viaje — y es exactamente ahí donde nuestros socios Premium (pousadas, restaurantes, operadores) aparecen como recomendación natural en el cuerpo del texto. <strong>El canal de tráfico es contenido. El canal de monetización es placement.</strong>">Eco Sul publiziert keine Unterkünfte-Listings — Eco Sul schreibt <strong>Destination-Guides</strong>: &lsquo;praias Bombinhas&rsquo; (12.100 Suchen/Monat, LOW competition), &lsquo;o que fazer Joinville&rsquo; (6.600, LOW), &lsquo;vinícolas Bento Gonçalves&rsquo; (8.100, MITTEL). Wer diese Seiten liest, plant gerade seinen Trip — und genau an dieser Stelle erscheinen unsere Premium-Partner (Pousadas, Restaurants, Tourenanbieter) als natürliche Empfehlung im Fließtext. <strong>Der Traffic-Kanal ist Content. Der Monetarisierungs-Kanal ist Placement.</strong></p>
+
+    <!-- Activity Keywords Table - Sample -->
     <div class="table-wrapper">
       <table>
         <thead>
           <tr>
-            <th data-de="Kombination" data-pt="Combinação" data-en="Combination" data-es="Combinación">Kombination</th>
-            <th data-de="Beispiel-Keywords" data-pt="Exemplos de Keywords" data-en="Example Keywords" data-es="Ejemplos de Keywords">Beispiel-Keywords</th>
-            <th data-de="Gesch. Vol." data-pt="Vol. Est." data-en="Est. Vol." data-es="Vol. Est.">Gesch. Vol.</th>
+            <th data-de="Content-Seite (Beispiel)" data-pt="Página de Conteúdo (Exemplo)" data-en="Content Page (Example)" data-es="Página de Contenido (Ejemplo)">Content-Seite</th>
+            <th data-de="Bestes Keyword" data-pt="Melhor Keyword" data-en="Best Keyword" data-es="Mejor Keyword">Bestes Keyword</th>
+            <th data-de="Suchen/Monat" data-pt="Buscas/Mês" data-en="Searches/Month" data-es="Búsquedas/Mes">Suchen/Monat</th>
+            <th data-de="Wettbewerb" data-pt="Concorrência" data-en="Competition" data-es="Competencia">Wettbewerb</th>
+            <th data-de="Monetarisierung" data-pt="Monetização" data-en="Monetization" data-es="Monetización">Monetarisierung</th>
           </tr>
         </thead>
         <tbody>
-          <tr style="background:rgba(196,151,59,0.07);">
-            <td colspan="3" style="font-weight:600;" data-de="🏨 Unterkunft + Destination" data-pt="🏨 Hospedagem + Destino" data-en="🏨 Accommodation + Destination" data-es="🏨 Alojamiento + Destino">🏨 Unterkunft + Destination</td>
+          <tr style="background:rgba(196,151,59,0.06);">
+            <td colspan="5" style="font-weight:700;font-size:0.85em;letter-spacing:0.04em;" data-de="🌲 PARANÁ — Strand, Natur, Stadtführer" data-pt="🌲 PARANÁ — Praias, Natureza, Guias Urbanos" data-en="🌲 PARANÁ — Beach, Nature, City Guides" data-es="🌲 PARANÁ — Playa, Naturaleza, Guías Urbanas">🌲 PARANÁ — Strand, Natur, Stadtführer</td>
           </tr>
-          <tr><td>pousada Urubici</td><td>pousada em Urubici SC, pousada romântica Urubici</td><td>2.900</td></tr>
-          <tr><td>hotel serra catarinense</td><td>hotel São Joaquim, hotel Bom Jardim da Serra</td><td>1.800</td></tr>
-          <tr><td>pousada Londrina</td><td>pousada rural Londrina, hospedagem Londrina PR</td><td>1.200</td></tr>
-          <tr><td>pousada Ilha do Mel</td><td>pousada ecológica Ilha do Mel, hospedagem Ilha do Mel</td><td>3.100</td></tr>
-          <tr><td>hotel Morretes</td><td>pousada Morretes PR, hospedagem Morretes</td><td>880</td></tr>
-          <tr><td>pousada Gramado</td><td>pousada romântica Gramado, chalé Gramado</td><td>6.600</td></tr>
-          <tr><td>hotel Cambará do Sul</td><td>pousada Cambará do Sul, hospedagem cânions</td><td>1.400</td></tr>
-          <tr><td>pousada Lapa PR</td><td>pousada rural Lapa, turismo rural Lapa</td><td>480</td></tr>
-          <tr style="background:rgba(196,151,59,0.07);">
-            <td colspan="3" style="font-weight:600;" data-de="🧳 Unterkunft + Erlebnis" data-pt="🧳 Hospedagem + Experiência" data-en="🧳 Accommodation + Experience" data-es="🧳 Alojamiento + Experiencia">🧳 Unterkunft + Erlebnis</td>
+          <tr><td data-de="Pontos turísticos Curitiba — Guide" data-pt="Guia pontos turísticos Curitiba">Pontos turísticos Curitiba</td><td>pontos turísticos Curitiba</td><td><strong>27.100</strong></td><td style="color:orange;" data-de="MITTEL" data-pt="MÉDIA" data-en="MEDIUM" data-es="MEDIA">MITTEL</td><td data-de="Hotels, Restaurants, Touren in Curitiba" data-pt="Hotéis, restaurantes, passeios em Curitiba">Hotels, Restaurants, Touren</td></tr>
+          <tr><td data-de="Praias Guaratuba — Strandführer" data-pt="Guia praias de Guaratuba">Praias Guaratuba</td><td>praias Guaratuba</td><td><strong>18.100</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Pousadas direkt am Strand, Bootstouren" data-pt="Pousadas na praia, passeios de barco">Pousadas, Bootstouren</td></tr>
+          <tr><td data-de="Pontos turísticos Foz — Entdecken abseits der Massen" data-pt="Foz do Iguaçu além das cataratas">Foz do Iguaçu — jenseits der Massen</td><td>pontos turísticos Foz do Iguaçu</td><td><strong>5.400</strong></td><td style="color:orange;" data-de="MITTEL" data-pt="MÉDIA" data-en="MEDIUM" data-es="MEDIA">MITTEL</td><td data-de="Eco-Lodges, Natururlaub, Bootstouren Iguaçu" data-pt="Eco-lodges, natureza, passeios Iguaçu">Eco-Lodges, Naturtouren</td></tr>
+          <tr><td data-de="Ilha do Mel — Was tun, Strände, Trails" data-pt="Ilha do Mel — o que fazer, praias, trilhas">Ilha do Mel — Strände &amp; Trails</td><td>praias Ilha do Mel</td><td><strong>1.600</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Pousadas ohne Auto, Eco-Camps" data-pt="Pousadas sem carro, eco-camps">Pousadas, Eco-Camps</td></tr>
+          <tr><td data-de="Londrina — Stadtführer &amp; Ausflüge" data-pt="Londrina — guia e passeios">Londrina — Entdecken</td><td>o que fazer Londrina</td><td><strong>3.600</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Stadthotels, Restaurants, Tagesausflüge" data-pt="Hotéis, restaurantes, passeios de dia">Hotels, Restaurants</td></tr>
+          <tr style="background:rgba(64,145,108,0.06);">
+            <td colspan="5" style="font-weight:700;font-size:0.85em;letter-spacing:0.04em;" data-de="🏔 SANTA CATARINA — Küste, Berge, Kulturstädte" data-pt="🏔 SANTA CATARINA — Litoral, Serra, Cidades Culturais" data-en="🏔 SANTA CATARINA — Coast, Mountains, Cultural Cities" data-es="🏔 SANTA CATARINA — Costa, Serra, Ciudades Culturales">🏔 SANTA CATARINA — Küste, Berge, Kulturstädte</td>
           </tr>
-          <tr><td>pousada com trilha</td><td>pousada com trilha SC, pousada perto de cachoeira</td><td>720</td></tr>
-          <tr><td>eco lodge Mata Atlântica</td><td>hospedagem Mata Atlântica, cabana na floresta</td><td>590</td></tr>
-          <tr><td>pousada rota do vinho</td><td>hospedagem enoturismo Paraná, pousada vinícola</td><td>480</td></tr>
-          <tr><td>hotel fazenda sul Brasil</td><td>hotel fazenda PR, hotel fazenda SC, agroturismo</td><td>2.100</td></tr>
-          <tr style="background:rgba(196,151,59,0.07);">
-            <td colspan="3" style="font-weight:600;" data-de="🌊 Erlebnis + Destination" data-pt="🌊 Experiência + Destino" data-en="🌊 Experience + Destination" data-es="🌊 Experiencia + Destino">🌊 Erlebnis + Destination</td>
+          <tr><td data-de="Praias Bombinhas — Dive &amp; Strand Guide" data-pt="Praias Bombinhas — guia de mergulho e praias">Praias Bombinhas — Tauchen &amp; Strand</td><td>praias Bombinhas</td><td><strong>12.100</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Pousadas, Tauchanbieter, Bootstouren" data-pt="Pousadas, operadores de mergulho, passeios">Pousadas, Tauchschulen</td></tr>
+          <tr><td data-de="O que fazer Florianópolis — Komplettführer" data-pt="O que fazer Florianópolis — guia completo">O que fazer Florianópolis</td><td>o que fazer Florianópolis</td><td><strong>8.100</strong></td><td style="color:var(--red,#c0392b);" data-de="HOCH" data-pt="ALTA" data-en="HIGH" data-es="ALTA">HOCH</td><td data-de="Boutique-Pousadas, Surf-Schools, Eco-Touren" data-pt="Pousadas boutique, surf, ecoturismo">Boutique-Pousadas, Surf</td></tr>
+          <tr><td data-de="O que fazer Blumenau — Bier, Kultur, Natur" data-pt="O que fazer Blumenau — cerveja, cultura, natureza">O que fazer Blumenau</td><td>o que fazer Blumenau</td><td><strong>8.100</strong></td><td style="color:orange;" data-de="MITTEL" data-pt="MÉDIA" data-en="MEDIUM" data-es="MEDIA">MITTEL</td><td data-de="Hotels, Brauereien, Agro-Pousadas" data-pt="Hotéis, cervejarias, agropousadas">Hotels, Brauereien</td></tr>
+          <tr><td data-de="O que fazer Joinville — Kulturreise Guide" data-pt="O que fazer Joinville — guia cultural">O que fazer Joinville</td><td>o que fazer Joinville</td><td><strong>6.600</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Boutique-Hotels, Restaurants, Events" data-pt="Hotéis boutique, restaurantes, eventos">Boutique-Hotels, Events</td></tr>
+          <tr><td data-de="O que fazer Urubici — Trails, Wasserfälle, Kälte" data-pt="O que fazer Urubici — trilhas, cachoeiras, frio">O que fazer Urubici</td><td>o que fazer Urubici</td><td><strong>5.400</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Chalés, Eco-Pousadas, Trilha-Guides" data-pt="Chalés, eco-pousadas, guias de trilha">Chalés, Eco-Pousadas</td></tr>
+          <tr><td data-de="Praias Garopaba — Surfer &amp; Naturliebhaber" data-pt="Praias Garopaba — surfistas e amantes da natureza">Praias Garopaba</td><td>praias Garopaba</td><td><strong>5.400</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Surf-Pousadas, Whale-Watching, Restaurants" data-pt="Pousadas surf, baleias, restaurantes">Surf-Pousadas, Naturtouren</td></tr>
+          <tr style="background:rgba(184,134,11,0.06);">
+            <td colspan="5" style="font-weight:700;font-size:0.85em;letter-spacing:0.04em;" data-de="🍇 RIO GRANDE DO SUL — Weinroute, Natur, Küste" data-pt="🍇 RIO GRANDE DO SUL — Vinhos, Natureza, Praias" data-en="🍇 RIO GRANDE DO SUL — Wine Route, Nature, Coast" data-es="🍇 RIO GRANDE DO SUL — Ruta del Vino, Naturaleza, Costa">🍇 RIO GRANDE DO SUL — Weinroute, Natur, Küste</td>
           </tr>
-          <tr><td>cachoeira serra catarinense</td><td>cachoeira Urubici, cachoeira Avencal</td><td>1.600</td></tr>
-          <tr><td>trilha Aparados da Serra</td><td>trekking cânions, trilha Rio do Boi</td><td>1.300</td></tr>
-          <tr><td>cavalgada Lages</td><td>cavalgada serra catarinense, passeio a cavalo SC</td><td>390</td></tr>
-          <tr><td>rafting rio Iguacu</td><td>rafting Paraná, aventura Foz do Iguaçu</td><td>520</td></tr>
-          <tr><td>vinhos São Joaquim</td><td>enoturismo São Joaquim, vinícola altitude SC</td><td>880</td></tr>
+          <tr><td data-de="O que fazer Gramado — Komplettführer" data-pt="O que fazer Gramado — guia completo">O que fazer Gramado</td><td>o que fazer Gramado</td><td><strong>18.100</strong></td><td style="color:var(--red,#c0392b);" data-de="HOCH" data-pt="ALTA" data-en="HIGH" data-es="ALTA">HOCH</td><td data-de="Boutique-Hotels, Chalés, Restaurants, Events" data-pt="Hotéis boutique, chalés, restaurantes">Boutique-Hotels, Chalés</td></tr>
+          <tr><td data-de="Pontos turísticos Gramado — Was sehen" data-pt="Pontos turísticos Gramado — o que ver">Pontos turísticos Gramado</td><td>pontos turísticos Gramado</td><td><strong>12.100</strong></td><td style="color:orange;" data-de="MITTEL" data-pt="MÉDIA" data-en="MEDIUM" data-es="MEDIA">MITTEL</td><td data-de="Hotels, Shops, Erlebnis-Anbieter" data-pt="Hotéis, lojas, operadores de experiências">Hotels, Erlebnisanbieter</td></tr>
+          <tr><td data-de="O que fazer Porto Alegre — Stadtführer" data-pt="O que fazer Porto Alegre — guia urbano">O que fazer Porto Alegre</td><td>o que fazer Porto Alegre</td><td><strong>9.900</strong></td><td style="color:var(--red,#c0392b);" data-de="HOCH" data-pt="ALTA" data-en="HIGH" data-es="ALTA">HOCH</td><td data-de="Design-Hotels, Restaurants, City-Touren" data-pt="Hotéis design, restaurantes, city tours">Design-Hotels, City-Touren</td></tr>
+          <tr><td data-de="Vinícolas Bento Gonçalves — Weinrouten-Guide" data-pt="Vinícolas Bento Gonçalves — guia da rota do vinho">Vinícolas Bento Gonçalves</td><td>vinícolas Bento Gonçalves</td><td><strong>8.100</strong></td><td style="color:orange;" data-de="MITTEL" data-pt="MÉDIA" data-en="MEDIUM" data-es="MEDIA">MITTEL</td><td data-de="Weingüter, Boutique-Pousadas, Degustationen" data-pt="Vinícolas, pousadas boutique, degustações">Weingüter, Pousadas</td></tr>
+          <tr><td data-de="Praias RS — Küstenführer für ganz RS" data-pt="Praias Rio Grande do Sul — guia do litoral gaúcho">Praias Rio Grande do Sul</td><td>praias Rio Grande do Sul</td><td><strong>8.100</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Alle Küstenorte RS: Torres, Tramandaí, Xangri-lá" data-pt="Torres, Tramandaí, Xangri-lá — pousadas e restaurantes">Torres, Tramandaí, Xangri-lá</td></tr>
+          <tr><td data-de="O que fazer Bento Gonçalves — Weinstadt Guide" data-pt="O que fazer Bento Gonçalves — guia da cidade do vinho">O que fazer Bento Gonçalves</td><td>o que fazer Bento Gonçalves</td><td><strong>5.400</strong></td><td style="color:var(--red,#c0392b);" data-de="HOCH" data-pt="ALTA" data-en="HIGH" data-es="ALTA">HOCH</td><td data-de="Weingut-Pousadas, Restaurants, Celeiros" data-pt="Pousadas em vinícolas, restaurantes, adegas">Weingut-Pousadas</td></tr>
+          <tr><td data-de="Cachoeira Caracol — Ausflug &amp; Wanderung" data-pt="Cachoeira do Caracol — passeio e trilha">Cachoeira Caracol</td><td>cachoeira Caracol</td><td><strong>2.900</strong></td><td style="color:var(--green-600);font-weight:600;" data-de="NIEDRIG ✦" data-pt="BAIXA ✦" data-en="LOW ✦" data-es="BAJA ✦">NIEDRIG ✦</td><td data-de="Pousadas Canela, Adventure-Anbieter" data-pt="Pousadas em Canela, operadores de aventura">Pousadas Canela, Adventure</td></tr>
+          <tr style="background:rgba(27,67,50,0.09);font-weight:700;">
+            <td colspan="2" data-de="GESAMT gemessenes Suchvolumen (31 Destination-Cluster, 120+ Keywords)" data-pt="TOTAL volume de busca medido (31 clusters de destino, 120+ keywords)" data-en="TOTAL measured search volume (31 destination clusters, 120+ keywords)" data-es="TOTAL volumen de búsqueda medido (31 clusters de destino, 120+ keywords)">GESAMT — 31 Destination-Cluster, 120+ Keywords</td>
+            <td><strong>227.400/Mo</strong></td>
+            <td colspan="2" style="font-size:0.85em;font-weight:400;" data-de="+ Long-Tail ×3 = ~680.000 adressierbar" data-pt="+ long-tail ×3 = ~680.000 endereçável" data-en="+ long-tail ×3 = ~680,000 addressable" data-es="+ long-tail ×3 = ~680.000 direccionable">+ Long-Tail ×3 = ~680.000 adressierbar</td>
+          </tr>
         </tbody>
       </table>
     </div>
+    <p style="font-size:0.78rem;color:var(--text-tertiary,#888);margin-top:0.4rem;margin-bottom:1.5rem;line-height:1.5;" data-de="✦ = niedriger Wettbewerb = schnelle Rankings für neue Site. Quelle: DataForSEO / Google Ads Keyword Planner, April 2026, PT-BR, Brasilien." data-pt="✦ = baixa concorrência = rankings rápidos para site novo. Fonte: DataForSEO / Google Ads Keyword Planner, abril 2026, PT-BR, Brasil." data-en="✦ = low competition = fast rankings for new site. Source: DataForSEO / Google Ads Keyword Planner, April 2026, PT-BR, Brazil." data-es="✦ = baja competencia = rankings rápidos para sitio nuevo. Fuente: DataForSEO / Google Ads Keyword Planner, abril 2026, PT-BR, Brasil.">✦ = niedriger Wettbewerb = schnelle Rankings für neue Site. Quelle: DataForSEO / Google Ads Keyword Planner, April 2026, PT-BR, Brasilien.</p>
 
-    <div class="callout" style="border-left-color:var(--eco-gold,#C4973B);" data-de="<strong>Skalierungslogik:</strong> 25 Top-Destinationen × 4 Unterkunftstypen (pousada, hotel, chalé, cabana) × 4 Sprachen = <strong>400+ optimierte Landingpages</strong> allein aus diesem Cluster. Dazu kommen 15+ Erlebnistypen (trilha, cachoeira, cavalgada, rafting, vinho etc.) kombiniert mit Destinationen = weitere <strong>300+ Seiten</strong>. Gesamtpotenzial: <strong>700+ hochkonvertierende Seiten</strong> mit klarer Buchungsintention." data-pt="<strong>Lógica de escalabilidade:</strong> 25 top destinos × 4 tipos de hospedagem (pousada, hotel, chalé, cabana) × 4 idiomas = <strong>400+ landing pages otimizadas</strong> somente deste cluster. Somam-se 15+ tipos de experiência (trilha, cachoeira, cavalgada, rafting, vinho etc.) combinados com destinos = mais <strong>300+ páginas</strong>. Potencial total: <strong>700+ páginas de alta conversão</strong> com clara intenção de reserva." data-en="<strong>Scaling logic:</strong> 25 top destinations × 4 accommodation types (pousada, hotel, chalet, cabin) × 4 languages = <strong>400+ optimized landing pages</strong> from this cluster alone. Add 15+ experience types (trail, waterfall, horseback, rafting, wine etc.) combined with destinations = another <strong>300+ pages</strong>. Total potential: <strong>700+ high-converting pages</strong> with clear booking intent." data-es="<strong>Lógica de escalabilidad:</strong> 25 top destinos × 4 tipos de alojamiento (pousada, hotel, chalé, cabaña) × 4 idiomas = <strong>400+ landing pages optimizadas</strong> solo de este cluster. Se suman 15+ tipos de experiencia (sendero, cascada, cabalgata, rafting, vino etc.) combinados con destinos = otras <strong>300+ páginas</strong>. Potencial total: <strong>700+ páginas de alta conversión</strong> con clara intención de reserva."><strong>Skalierungslogik:</strong> 25 Top-Destinationen × 4 Unterkunftstypen (pousada, hotel, chalé, cabana) × 4 Sprachen = <strong>400+ optimierte Landingpages</strong> allein aus diesem Cluster. Dazu kommen 15+ Erlebnistypen (trilha, cachoeira, cavalgada, rafting, vinho etc.) kombiniert mit Destinationen = weitere <strong>300+ Seiten</strong>. Gesamtpotenzial: <strong>700+ hochkonvertierende Seiten</strong> mit klarer Buchungsintention.</div>
+    <!-- ===== PARTNER VALUE NARRATIVE ===== -->
+    <h3 class="subsection-title" style="margin-top:2.5rem;"
+      data-de="Was bedeutet das für einen Partner?"
+      data-pt="O que isso significa para um parceiro?"
+      data-en="What does this mean for a partner?"
+      data-es="¿Qué significa esto para un socio?">Was bedeutet das für einen Partner?</h3>
+
+    <p class="body-text" style="margin-bottom:1.5rem;"
+      data-de="Wer auf Google nach <em>pontos turísticos Foz do Iguaçu</em> sucht, ist kein zufälliger Besucher — das ist jemand, der gerade aktiv seine Reise plant. Eco Sul rankt für genau diese Seiten. Ein Premium-Partner, der dort erscheint, zahlt R$490/Monat — und erreicht monatlich mehr qualifizierte Leads als die meisten Betriebe durch ihr gesamtes Marketing."
+      data-pt="Quem pesquisa <em>pontos turísticos Foz do Iguaçu</em> no Google não é um visitante aleatório — é alguém que está ativamente planejando sua viagem. O Eco Sul ranqueia exatamente para essas páginas. Um parceiro Premium que aparece lá paga R$490/mês — e alcança mensalmente mais leads qualificados do que a maioria dos negócios com todo o seu marketing."
+      data-en="Someone searching <em>pontos turísticos Foz do Iguaçu</em> on Google isn't a random visitor — they're actively planning their trip right now. Eco Sul ranks for exactly these pages. A Premium partner featured there pays R$490/month — and reaches more qualified leads monthly than most businesses do with their entire marketing budget."
+      data-es="Quien busca <em>pontos turísticos Foz do Iguaçu</em> en Google no es un visitante casual — es alguien que está planeando activamente su viaje. Eco Sul rankea exactamente para estas páginas. Un socio Premium que aparece allí paga R$490/mes — y alcanza mensualmente más leads calificados que la mayoría de los negocios con todo su marketing.">Wer auf Google nach <em>pontos turísticos Foz do Iguaçu</em> sucht, ist kein zufälliger Besucher — das ist jemand, der gerade aktiv seine Reise plant. Eco Sul rankt für genau diese Seiten. Ein Premium-Partner, der dort erscheint, zahlt R$490/Monat — und erreicht monatlich mehr qualifizierte Leads als die meisten Betriebe durch ihr gesamtes Marketing.</p>
+
+    <!-- Partner Value Cards -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin-bottom:1.5rem;">
+
+      <!-- Card 1: Foz do Iguaçu -->
+      <div style="background:linear-gradient(135deg,rgba(196,151,59,0.08),rgba(196,151,59,0.03));border:1px solid rgba(196,151,59,0.25);border-radius:12px;padding:1.25rem 1.4rem;">
+        <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;color:var(--eco-gold,#C4973B);text-transform:uppercase;margin-bottom:0.5rem;"
+          data-de="🌊 Foz do Iguaçu"
+          data-pt="🌊 Foz do Iguaçu"
+          data-en="🌊 Foz do Iguaçu"
+          data-es="🌊 Foz do Iguaçu">🌊 Foz do Iguaçu</div>
+        <div style="font-size:1.05rem;font-weight:700;color:var(--text-primary,#FAF8F2);margin-bottom:0.3rem;"
+          data-de="5.400 Suchen/Monat"
+          data-pt="5.400 buscas/mês"
+          data-en="5,400 searches/month"
+          data-es="5.400 búsquedas/mes">5.400 Suchen/Monat</div>
+        <div style="font-size:0.82rem;color:var(--text-secondary,#B0A898);line-height:1.55;margin-bottom:0.75rem;"
+          data-de='Keyword: "pontos turísticos Foz do Iguaçu" · Position 1 bringt ~25% CTR'
+          data-pt='Keyword: "pontos turísticos Foz do Iguaçu" · Posição 1 gera ~25% CTR'
+          data-en='Keyword: "pontos turísticos Foz do Iguaçu" · Position 1 delivers ~25% CTR'
+          data-es='Keyword: "pontos turísticos Foz do Iguaçu" · Posición 1 genera ~25% CTR'>Keyword: "pontos turísticos Foz do Iguaçu" · Position 1 bringt ~25% CTR</div>
+        <div style="background:rgba(196,151,59,0.12);border-radius:8px;padding:0.6rem 0.8rem;margin-bottom:0.5rem;">
+          <span style="font-size:1.3rem;font-weight:800;color:var(--eco-gold,#C4973B);">~1.350</span>
+          <span style="font-size:0.8rem;color:var(--text-secondary,#B0A898);margin-left:0.4rem;"
+            data-de="qualif. Besucher/Monat auf dieser Seite"
+            data-pt="visitantes qualif./mês nessa página"
+            data-en="qualified visitors/month on this page"
+            data-es="visitantes cualif./mes en esta página">qualif. Besucher/Monat auf dieser Seite</span>
+        </div>
+        <div style="font-size:0.78rem;color:var(--green-600,#4CAF7D);font-weight:600;"
+          data-de="→ Premium-Partner zahlt R$490/Mo. = 0,36 R$ pro Lead"
+          data-pt="→ Parceiro Premium paga R$490/mês = R$0,36 por lead"
+          data-en="→ Premium partner pays R$490/mo = R$0.36 per lead"
+          data-es="→ Socio Premium paga R$490/mes = R$0,36 por lead">→ Premium-Partner zahlt R$490/Mo. = 0,36 R$ pro Lead</div>
+      </div>
+
+      <!-- Card 2: Guaratuba / Praias -->
+      <div style="background:linear-gradient(135deg,rgba(76,175,125,0.08),rgba(76,175,125,0.03));border:1px solid rgba(76,175,125,0.25);border-radius:12px;padding:1.25rem 1.4rem;">
+        <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;color:var(--green-600,#4CAF7D);text-transform:uppercase;margin-bottom:0.5rem;"
+          data-de="🏖 Guaratuba / Litoral PR"
+          data-pt="🏖 Guaratuba / Litoral PR"
+          data-en="🏖 Guaratuba / PR Coast"
+          data-es="🏖 Guaratuba / Costa PR">🏖 Guaratuba / Litoral PR</div>
+        <div style="font-size:1.05rem;font-weight:700;color:var(--text-primary,#FAF8F2);margin-bottom:0.3rem;"
+          data-de="18.100 Suchen/Monat"
+          data-pt="18.100 buscas/mês"
+          data-en="18,100 searches/month"
+          data-es="18.100 búsquedas/mes">18.100 Suchen/Monat</div>
+        <div style="font-size:0.82rem;color:var(--text-secondary,#B0A898);line-height:1.55;margin-bottom:0.75rem;"
+          data-de='Keyword: "praias Guaratuba" · LOW competition ✦'
+          data-pt='Keyword: "praias Guaratuba" · Concorrência BAIXA ✦'
+          data-en='Keyword: "praias Guaratuba" · LOW competition ✦'
+          data-es='Keyword: "praias Guaratuba" · Competencia BAJA ✦'>Keyword: "praias Guaratuba" · LOW competition ✦</div>
+        <div style="background:rgba(76,175,125,0.12);border-radius:8px;padding:0.6rem 0.8rem;margin-bottom:0.5rem;">
+          <span style="font-size:1.3rem;font-weight:800;color:var(--green-600,#4CAF7D);">~4.500</span>
+          <span style="font-size:0.8rem;color:var(--text-secondary,#B0A898);margin-left:0.4rem;"
+            data-de="qualif. Besucher/Monat auf dieser Seite"
+            data-pt="visitantes qualif./mês nessa página"
+            data-en="qualified visitors/month on this page"
+            data-es="visitantes cualif./mes en esta página">qualif. Besucher/Monat auf dieser Seite</span>
+        </div>
+        <div style="font-size:0.78rem;color:var(--green-600,#4CAF7D);font-weight:600;"
+          data-de="→ Premium-Partner zahlt R$490/Mo. = 0,11 R$ pro Lead"
+          data-pt="→ Parceiro Premium paga R$490/mês = R$0,11 por lead"
+          data-en="→ Premium partner pays R$490/mo = R$0.11 per lead"
+          data-es="→ Socio Premium paga R$490/mes = R$0,11 por lead">→ Premium-Partner zahlt R$490/Mo. = 0,11 R$ pro Lead</div>
+      </div>
+
+      <!-- Card 3: Florianópolis -->
+      <div style="background:linear-gradient(135deg,rgba(100,160,220,0.08),rgba(100,160,220,0.03));border:1px solid rgba(100,160,220,0.25);border-radius:12px;padding:1.25rem 1.4rem;">
+        <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;color:#64A0DC;text-transform:uppercase;margin-bottom:0.5rem;"
+          data-de="🌺 Florianópolis"
+          data-pt="🌺 Florianópolis"
+          data-en="🌺 Florianópolis"
+          data-es="🌺 Florianópolis">🌺 Florianópolis</div>
+        <div style="font-size:1.05rem;font-weight:700;color:var(--text-primary,#FAF8F2);margin-bottom:0.3rem;"
+          data-de="22.200 Suchen/Monat"
+          data-pt="22.200 buscas/mês"
+          data-en="22,200 searches/month"
+          data-es="22.200 búsquedas/mes">22.200 Suchen/Monat</div>
+        <div style="font-size:0.82rem;color:var(--text-secondary,#B0A898);line-height:1.55;margin-bottom:0.75rem;"
+          data-de='Keyword: "o que fazer Florianópolis" · kombinierbares Cluster'
+          data-pt='Keyword: "o que fazer Florianópolis" · cluster combinável'
+          data-en='Keyword: "o que fazer Florianópolis" · combinable cluster'
+          data-es='Keyword: "o que fazer Florianópolis" · clúster combinable'>Keyword: "o que fazer Florianópolis" · kombinierbares Cluster</div>
+        <div style="background:rgba(100,160,220,0.12);border-radius:8px;padding:0.6rem 0.8rem;margin-bottom:0.5rem;">
+          <span style="font-size:1.3rem;font-weight:800;color:#64A0DC;">~5.500</span>
+          <span style="font-size:0.8rem;color:var(--text-secondary,#B0A898);margin-left:0.4rem;"
+            data-de="qualif. Besucher/Monat auf dieser Seite"
+            data-pt="visitantes qualif./mês nessa página"
+            data-en="qualified visitors/month on this page"
+            data-es="visitantes cualif./mes en esta página">qualif. Besucher/Monat auf dieser Seite</span>
+        </div>
+        <div style="font-size:0.78rem;color:#64A0DC;font-weight:600;"
+          data-de="→ Premium-Partner zahlt R$490/Mo. = 0,09 R$ pro Lead"
+          data-pt="→ Parceiro Premium paga R$490/mês = R$0,09 por lead"
+          data-en="→ Premium partner pays R$490/mo = R$0.09 per lead"
+          data-es="→ Socio Premium paga R$490/mes = R$0,09 por lead">→ Premium-Partner zahlt R$490/Mo. = 0,09 R$ pro Lead</div>
+      </div>
+
+    </div>
+
+    <!-- Google Ads comparison callout -->
+    <div class="callout" style="border-left-color:var(--eco-gold,#C4973B);margin-bottom:1rem;">
+      <strong
+        data-de="Vergleich: Was kostet derselbe Reach bei Google Ads?"
+        data-pt="Comparativo: Quanto custa o mesmo alcance no Google Ads?"
+        data-en="Comparison: What does the same reach cost on Google Ads?"
+        data-es="Comparativa: ¿Cuánto cuesta el mismo alcance en Google Ads?">Vergleich: Was kostet derselbe Reach bei Google Ads?</strong>
+      <br>
+      <span
+        data-de="Durchschnittlicher CPC für brasilianische Tourismus-Keywords: R$1,80–3,50 (Google Ads, 2026). 1.350 Klicks auf Foz-do-Iguaçu-Niveau würden Google Ads <strong>R$2.400–4.700/Monat</strong> kosten — also das <strong>5–10-fache</strong> eines Premium-Listings bei Eco Sul. Und der Eco Sul-Besucher ist kein bezahlter Klick — er ist organisch, tief im Planungsprozess, und landet auf einem redaktionellen Guide, nicht auf einer Ad-Landing-Page."
+        data-pt="CPC médio para keywords de turismo brasileiro: R$1,80–3,50 (Google Ads, 2026). 1.350 cliques no nível Foz do Iguaçu custariam no Google Ads <strong>R$2.400–4.700/mês</strong> — ou seja, <strong>5 a 10 vezes</strong> o valor de um Premium Listing no Eco Sul. E o visitante do Eco Sul não é um clique pago — é orgânico, fundo de funil de planejamento, e chega em um guia editorial, não em uma landing page de anúncio."
+        data-en="Average CPC for Brazilian tourism keywords: R$1.80–3.50 (Google Ads, 2026). 1,350 clicks at Foz do Iguaçu level would cost <strong>R$2,400–4,700/month</strong> on Google Ads — that's <strong>5–10× more</strong> than a Premium Listing at Eco Sul. And the Eco Sul visitor isn't a paid click — they're organic, deep in the planning journey, landing on an editorial guide, not an ad landing page."
+        data-es="CPC promedio para keywords de turismo brasileño: R$1,80–3,50 (Google Ads, 2026). 1.350 clics al nivel de Foz do Iguaçu costarían <strong>R$2.400–4.700/mes</strong> en Google Ads — es decir, <strong>5–10 veces más</strong> que un Premium Listing en Eco Sul. Y el visitante de Eco Sul no es un clic pagado — es orgánico, en plena fase de planificación, y llega a una guía editorial, no a una landing page de anuncio.">Durchschnittlicher CPC für brasilianische Tourismus-Keywords: R$1,80–3,50 (Google Ads, 2026). 1.350 Klicks auf Foz-do-Iguaçu-Niveau würden Google Ads <strong>R$2.400–4.700/Monat</strong> kosten — also das <strong>5–10-fache</strong> eines Premium-Listings bei Eco Sul. Und der Eco Sul-Besucher ist kein bezahlter Klick — er ist organisch, tief im Planungsprozess, und landet auf einem redaktionellen Guide, nicht auf einer Ad-Landing-Page.</span>
+    </div>
+
+    <!-- The "Reiseplan-Moment" insight -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.75rem;margin-bottom:2rem;">
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:1rem 1.1rem;text-align:center;">
+        <div style="font-size:1.6rem;font-weight:800;color:var(--eco-gold,#C4973B);">80%</div>
+        <div style="font-size:0.78rem;color:var(--text-secondary,#B0A898);line-height:1.45;margin-top:0.3rem;"
+          data-de="der Reisenden entscheiden Unterkunft und Aktivitäten <em>beim Recherchieren</em> — nicht auf Booking.com"
+          data-pt="dos viajantes decidem acomodação e atividades <em>durante a pesquisa</em> — não no Booking.com"
+          data-en="of travelers decide on accommodation and activities <em>while researching</em> — not on Booking.com"
+          data-es="de los viajeros deciden alojamiento y actividades <em>durante la investigación</em> — no en Booking.com">der Reisenden entscheiden Unterkunft und Aktivitäten <em>beim Recherchieren</em> — nicht auf Booking.com</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:1rem 1.1rem;text-align:center;">
+        <div style="font-size:1.6rem;font-weight:800;color:var(--green-600,#4CAF7D);">R$490</div>
+        <div style="font-size:0.78rem;color:var(--text-secondary,#B0A898);line-height:1.45;margin-top:0.3rem;"
+          data-de="pro Monat für ein Premium-Placement — erscheint auf einer Seite, die aktive Reiseplaner lesen"
+          data-pt="por mês para um Premium Placement — aparece na página que planejadores ativos de viagem leem"
+          data-en="per month for a Premium Placement — featured on the page active trip planners are reading"
+          data-es="por mes para un Premium Placement — aparece en la página que leen los planificadores activos de viaje">pro Monat für ein Premium-Placement — erscheint auf einer Seite, die aktive Reiseplaner lesen</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:1rem 1.1rem;text-align:center;">
+        <div style="font-size:1.6rem;font-weight:800;color:#64A0DC;">0 R$</div>
+        <div style="font-size:0.78rem;color:var(--text-secondary,#B0A898);line-height:1.45;margin-top:0.3rem;"
+          data-de="Kommission — keine Transaktion, kein Risiko. Der Partner zahlt eine Pauschal-Sichtbarkeitsgebühr"
+          data-pt="de comissão — sem transação, sem risco. O parceiro paga uma taxa fixa de visibilidade"
+          data-en="commission — no transaction, no risk. The partner pays a flat visibility fee"
+          data-es="de comisión — sin transacción, sin riesgo. El socio paga una tarifa fija de visibilidad">Kommission — keine Transaktion, kein Risiko. Der Partner zahlt eine Pauschal-Sichtbarkeitsgebühr</div>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:10px;padding:1rem 1.1rem;text-align:center;">
+        <div style="font-size:1.6rem;font-weight:800;color:var(--eco-gold,#C4973B);">227K</div>
+        <div style="font-size:0.78rem;color:var(--text-secondary,#B0A898);line-height:1.45;margin-top:0.3rem;"
+          data-de="validierte Suchen/Monat über 31 Destinationen — jede davon ein verkäufliches Placement"
+          data-pt="buscas validadas/mês em 31 destinos — cada uma é um placement vendável"
+          data-en="validated searches/month across 31 destinations — every one a sellable placement"
+          data-es="búsquedas validadas/mes en 31 destinos — cada una es un placement vendible">validierte Suchen/Monat über 31 Destinationen — jede davon ein verkäufliches Placement</div>
+      </div>
+    </div>
+    <!-- ===== END PARTNER VALUE NARRATIVE ===== -->
+
+    <div class="callout" style="border-left-color:var(--eco-gold,#C4973B);" data-de="<strong>Traffic-Kalkulation (bottom-up, datenbasiert):</strong> 31 validierte Destinationen × je 3–5 Content-Seiten = <strong>100–150 Kern-Seiten</strong>. Dazu kommen Kategorie-Guides (Cachoeiras SC: 1.600/Mo, Trilhas PR: 880/Mo, Praias RS: 8.100/Mo) + Vergleichs-Artikel = weitere <strong>100–150 Seiten</strong>. Bei konservativ 200 Besuchern/Seite/Monat im Schnitt: <strong>60.000–80.000 Besucher/Monat bei 300 Seiten</strong>. Monat 12-Ziel realistisch: <strong>30.000–60.000 Besucher/Monat</strong> — abhängig von Ranking-Tempo auf LOW/MEDIUM-competition-Keywords." data-pt="<strong>Cálculo de tráfego (bottom-up, baseado em dados):</strong> 31 destinos validados × 3–5 páginas de conteúdo cada = <strong>100–150 páginas principais</strong>. Mais guias de categoria (Cachoeiras SC: 1.600/mês, Trilhas PR: 880/mês, Praias RS: 8.100/mês) + artigos comparativos = mais <strong>100–150 páginas</strong>. Com 200 visitantes/página/mês em média de forma conservadora: <strong>60.000–80.000 visitantes/mês com 300 páginas</strong>. Meta realista mês 12: <strong>30.000–60.000 visitantes/mês</strong> — dependendo do ritmo de ranking em keywords LOW/MEDIUM competition." data-en="<strong>Traffic calculation (bottom-up, data-based):</strong> 31 validated destinations × 3–5 content pages each = <strong>100–150 core pages</strong>. Add category guides (Cachoeiras SC: 1,600/mo, Trilhas PR: 880/mo, Praias RS: 8,100/mo) + comparison articles = another <strong>100–150 pages</strong>. At conservative 200 visitors/page/month average: <strong>60,000–80,000 visitors/month at 300 pages</strong>. Realistic month 12 target: <strong>30,000–60,000 visitors/month</strong> — depending on ranking speed for LOW/MEDIUM competition keywords." data-es="<strong>Cálculo de tráfico (bottom-up, basado en datos):</strong> 31 destinos validados × 3–5 páginas de contenido cada uno = <strong>100–150 páginas principales</strong>. Más guías de categoría (Cachoeiras SC: 1.600/mes, Trilhas PR: 880/mes, Praias RS: 8.100/mes) + artículos comparativos = otras <strong>100–150 páginas</strong>. Con 200 visitantes/página/mes en promedio de forma conservadora: <strong>60.000–80.000 visitantes/mes con 300 páginas</strong>. Objetivo realista mes 12: <strong>30.000–60.000 visitantes/mes</strong> — dependiendo de la velocidad de ranking en keywords de competencia BAJA/MEDIA."><strong>Traffic-Kalkulation (bottom-up, datenbasiert):</strong> 31 validierte Destinationen × je 3–5 Content-Seiten = <strong>100–150 Kern-Seiten</strong>. Dazu kommen Kategorie-Guides (Cachoeiras SC: 1.600/Mo, Trilhas PR: 880/Mo, Praias RS: 8.100/Mo) + Vergleichs-Artikel = weitere <strong>100–150 Seiten</strong>. Bei konservativ 200 Besuchern/Seite/Monat im Schnitt: <strong>60.000–80.000 Besucher/Monat bei 300 Seiten</strong>. Monat 12-Ziel realistisch: <strong>30.000–60.000 Besucher/Monat</strong> — abhängig von Ranking-Tempo auf LOW/MEDIUM-competition-Keywords.</div>
 
     <h3 class="subsection-title" data-de="Content-Strategie" data-pt="Estratégia de Conteúdo" data-en="Content Strategy" data-es="Estrategia de Contenido">Content-Strategie</h3>
 
@@ -2020,11 +3728,64 @@ h3.subsection-title {
       <div class="phase-card">
         <div class="phase-label" data-de="Content-Kadenz" data-pt="Cadência de Conteúdo" data-en="Content Cadence" data-es="Cadencia de Contenido">Content-Kadenz</div>
         <div class="phase-title" data-de="10–15 SEO-Seiten / Woche" data-pt="10–15 páginas SEO / semana" data-en="10–15 SEO pages / week" data-es="10–15 páginas SEO / semana">10–15 SEO-Seiten / Woche</div>
-        <div class="phase-desc" data-de="Ziel: 50.000+ organische Besucher/Monat innerhalb von 12 Monaten" data-pt="Objetivo: 50.000+ visitantes orgânicos/mês em 12 meses" data-en="Target: 50,000+ organic visitors/month within 12 months" data-es="Objetivo: 50.000+ visitantes orgánicos/mes en 12 meses">Ziel: 50.000+ organische Besucher/Monat innerhalb von 12 Monaten</div>
+        <div class="phase-desc" data-de="Ziel Monat 12: 30.000–60.000 Besucher/Monat · 227.400 gemessene Suchen/Mo in 31 Destinationen (DataForSEO, April 2026) · adressierbar mit Long-Tail: ~680.000/Mo" data-pt="Meta mês 12: 30.000–60.000 visitantes/mês · 227.400 buscas medidas/mês em 31 destinos (DataForSEO, abril 2026) · endereçável com long-tail: ~680.000/mês" data-en="Month 12 target: 30,000–60,000 visitors/month · 227,400 measured searches/mo across 31 destinations (DataForSEO, April 2026) · addressable with long-tail: ~680,000/mo" data-es="Meta mes 12: 30.000–60.000 visitantes/mes · 227.400 búsquedas medidas/mes en 31 destinos (DataForSEO, abril 2026) · direccionable con long-tail: ~680.000/mes">Ziel Monat 12: 30.000–60.000 Besucher/Monat · 227.400 gemessene Suchen/Mo in 31 Destinationen (DataForSEO, April 2026) · adressierbar mit Long-Tail: ~680.000/Mo</div>
       </div>
     </div>
 
     <div class="callout" data-de="<strong>Technisches SEO:</strong> i18n hreflang-Tags für alle 4 Sprachen, Schema.org (LocalBusiness, TouristAttraction), Mobile-First-Indexierung, schnelle Ladezeiten. Ecoturismo ist die 2. größte Motivation für ausländische Touristen in Brasilien (16,3%)." data-pt="<strong>SEO Técnico:</strong> Tags hreflang i18n para os 4 idiomas, Schema.org (LocalBusiness, TouristAttraction), indexação Mobile-First, tempos de carregamento rápidos. Ecoturismo é a 2ª maior motivação de turistas estrangeiros no Brasil (16,3%)." data-en="<strong>Technical SEO:</strong> i18n hreflang tags for all 4 languages, Schema.org (LocalBusiness, TouristAttraction), Mobile-First indexing, fast load times. Ecotourism is the 2nd largest motivation for foreign tourists in Brazil (16.3%)." data-es="<strong>SEO Técnico:</strong> Etiquetas hreflang i18n para los 4 idiomas, Schema.org (LocalBusiness, TouristAttraction), indexación Mobile-First, tiempos de carga rápidos. El ecoturismo es la 2ª mayor motivación de turistas extranjeros en Brasil (16,3%)."><strong>Technisches SEO:</strong> i18n hreflang-Tags für alle 4 Sprachen, Schema.org (LocalBusiness, TouristAttraction), Mobile-First-Indexierung, schnelle Ladezeiten. Ecoturismo ist die 2. größte Motivation für ausländische Touristen in Brasilien (16,3%).</div>
+  </div>
+</section>
+
+<hr class="section-separator">
+
+<!-- ========== V2 BUCHUNGSSYSTEM ========== -->
+<section class="v2-section" id="v2">
+  <div class="section-inner fade-in">
+    <div class="section-number" style="color:var(--gold-light)" data-de="V2 — Buchungssystem" data-pt="V2 — Sistema de Reservas">V2 — Buchungssystem</div>
+    <h2 class="section-title" data-de="V2 — Das Buchungssystem ändert alles" data-pt="V2 — O Sistema de Reservas Muda Tudo" data-en="V2 — The Booking System Changes Everything">V2 — Das Buchungssystem ändert alles</h2>
+    <p class="section-subtitle" data-de="Der Gast bucht mitten in dem Reiseführer, den er gerade liest — keine Ablenkung, keine Konkurrenz." data-pt="O hóspede reserva dentro do guia de viagem que está lendo — sem distração, sem concorrência." data-en="The guest books right inside the travel guide they are reading — no distraction, no competition.">Der Gast bucht mitten in dem Reiseführer, den er gerade liest — keine Ablenkung, keine Konkurrenz.</p>
+
+    <div class="v2-comparison">
+      <div class="v2-comp-card v2-comp-booking">
+        <div class="v2-comp-label">Booking.com</div>
+        <div class="v2-comp-pct">15–20%</div>
+        <div class="v2-comp-desc" data-de="Kommission pro Buchung" data-pt="comissão por reserva" data-en="commission per booking">Kommission pro Buchung</div>
+      </div>
+      <div class="v2-comp-card v2-comp-ecosul">
+        <div class="v2-comp-label">Eco Sul</div>
+        <div class="v2-comp-pct">10%</div>
+        <div class="v2-comp-desc" data-de="(5% im Jahresplan)" data-pt="(5% no plano anual)" data-en="(5% on annual plan)">(5% im Jahresplan)</div>
+      </div>
+    </div>
+
+    <h3 class="subsection-title" style="color:#FAF8F2" data-de="Revenue-Projektion nach Traffic-Level" data-pt="Projeção de Receita por Nível de Tráfego" data-en="Revenue Projection by Traffic Level">Revenue-Projektion nach Traffic-Level</h3>
+
+    <div class="v2-booking-grid">
+      <div class="v2-booking-card">
+        <div class="v2-booking-visitors">30.000 <span data-de="Besucher/Monat" data-pt="visitantes/mês" data-en="visitors/month">Besucher/Monat</span></div>
+        <div class="v2-booking-revenue">R$18.000</div>
+        <div class="v2-booking-detail" data-de="600 Buchungen × R$300 × 10%" data-pt="600 reservas × R$300 × 10%" data-en="600 bookings × R$300 × 10%">600 Buchungen × R$300 × 10%</div>
+      </div>
+      <div class="v2-booking-card">
+        <div class="v2-booking-visitors">60.000 <span data-de="Besucher/Monat" data-pt="visitantes/mês" data-en="visitors/month">Besucher/Monat</span></div>
+        <div class="v2-booking-revenue">R$36.000</div>
+        <div class="v2-booking-detail" data-de="1.200 Buchungen × R$300 × 10%" data-pt="1.200 reservas × R$300 × 10%" data-en="1,200 bookings × R$300 × 10%">1.200 Buchungen × R$300 × 10%</div>
+      </div>
+      <div class="v2-booking-card">
+        <div class="v2-booking-visitors">120.000 <span data-de="Besucher/Monat" data-pt="visitantes/mês" data-en="visitors/month">Besucher/Monat</span></div>
+        <div class="v2-booking-revenue">R$72.000</div>
+        <div class="v2-booking-detail" data-de="2.400 Buchungen × R$300 × 10%" data-pt="2.400 reservas × R$300 × 10%" data-en="2,400 bookings × R$300 × 10%">2.400 Buchungen × R$300 × 10%</div>
+      </div>
+      <div class="v2-booking-card">
+        <div class="v2-booking-visitors">200.000 <span data-de="Besucher/Monat" data-pt="visitantes/mês" data-en="visitors/month">Besucher/Monat</span></div>
+        <div class="v2-booking-revenue">R$120.000</div>
+        <div class="v2-booking-detail" data-de="4.000 Buchungen × R$300 × 10%" data-pt="4.000 reservas × R$300 × 10%" data-en="4,000 bookings × R$300 × 10%">4.000 Buchungen × R$300 × 10%</div>
+      </div>
+    </div>
+
+    <div class="callout" data-de="<strong>Datenvorteil:</strong> Jede Buchung erzeugt wertvolle First-Party-Daten — woher kommen die Gäste, welche Saison, welches Ziel. Eco Sul wird zum einzigen Player im Markt, der aggregierte Buchungsdaten für Südbrasilien-Ökotourismus besitzt." data-pt="<strong>Vantagem de dados:</strong> Cada reserva gera dados first-party valiosos — de onde vêm os hóspedes, qual estação, qual destino. A Eco Sul se torna o único player do mercado com dados agregados de reservas para o ecoturismo do Sul do Brasil." data-en="<strong>Data advantage:</strong> Every booking generates valuable first-party data — where guests come from, which season, which destination. Eco Sul becomes the only player in the market with aggregated booking data for Southern Brazil ecotourism."><strong>Datenvorteil:</strong> Jede Buchung erzeugt wertvolle First-Party-Daten — woher kommen die Gäste, welche Saison, welches Ziel. Eco Sul wird zum einzigen Player im Markt, der aggregierte Buchungsdaten für Südbrasilien-Ökotourismus besitzt.</div>
+
+    <div class="callout" data-de="<strong>Aktivierungsstrategie:</strong> V2 wird nur aktiviert, wenn genug Volume da ist. Ein Hotel, das 3 Buchungen bekommt, findet es nett — eines, das 25 bekommt, verlängert ohne nachzudenken. Der richtige Zeitpunkt ist entscheidend." data-pt="<strong>Estratégia de ativação:</strong> V2 só é ativado quando houver volume suficiente. Um hotel que recebe 3 reservas acha interessante — um que recebe 25 renova sem pensar. O momento certo é decisivo." data-en="<strong>Activation strategy:</strong> V2 is only activated when there's enough volume. A hotel that gets 3 bookings thinks it's nice — one that gets 25 renews without thinking. The right timing is decisive."><strong>Aktivierungsstrategie:</strong> V2 wird nur aktiviert, wenn genug Volume da ist. Ein Hotel, das 3 Buchungen bekommt, findet es nett — eines, das 25 bekommt, verlängert ohne nachzudenken. Der richtige Zeitpunkt ist entscheidend.</div>
   </div>
 </section>
 
@@ -2099,8 +3860,8 @@ h3.subsection-title {
     <h3 class="subsection-title" data-de="Annahmen" data-pt="Premissas">Annahmen</h3>
 
     <ul class="assumptions-list">
-      <li data-de="80% der 1.285 Kernbetriebe werden zahlende Kunden (1.028)" data-pt="80% dos 1.285 negócios principais se tornam clientes pagantes (1.028)">80% der 1.285 Kernbetriebe werden zahlende Kunden (1.028)</li>
-      <li data-de="Stufenverteilung: 50% Básico, 35% Destaque, 15% Premium" data-pt="Distribuição por plano: 50% Básico, 35% Destaque, 15% Premium">Stufenverteilung: 50% Básico, 35% Destaque, 15% Premium</li>
+      <li data-de="10 Listing-Slots pro Seite (5 Unterkunft + 5 Gastronomia) — 60% Auslastung = 6 zahlende Partner pro Seite" data-pt="10 slots de listing por página (5 hospedagem + 5 gastronomia) — 60% de ocupação = 6 parceiros pagantes por página">10 Listing-Slots pro Seite (5 Unterkunft + 5 Gastronomia) — 60% Auslastung = 6 zahlende Partner pro Seite</li>
+      <li data-de="Preismix: Gastronomia Básico R$89, Unterkunft Ø R$217 (Mix Destaque/Premium)" data-pt="Mix de preços: gastronomia Básico R$89, hospedagem média R$217 (mix Destaque/Premium)">Preismix: Gastronomia Básico R$89, Unterkunft Ø R$217 (Mix Destaque/Premium)</li>
       <li data-de="Durchschnittliche Buchung: R$850" data-pt="Reserva média: R$850">Durchschnittliche Buchung: R$850</li>
       <li data-de="Konversionsrate Traffic → Buchung: konservative 0,7%" data-pt="Taxa de conversão tráfego → reserva: conservadora 0,7%">Konversionsrate Traffic → Buchung: konservative 0,7%</li>
       <li data-de="Wechselkurs: R$1 = €0,16" data-pt="Taxa de câmbio: R$1 = €0,16">Wechselkurs: R$1 = €0,16</li>
@@ -2260,20 +4021,14 @@ h3.subsection-title {
   <div class="section-inner fade-in">
     <div class="section-number" data-de="10 — Team" data-pt="10 — Equipe">10 — Team</div>
     <h2 class="section-title" data-de="Gründerteam" data-pt="Equipe Fundadora">Gründerteam</h2>
-    <p class="section-subtitle" data-de="Michael 34% · João Victor 33% · Pedro 33% — brasilianische Gesellschaft" data-pt="Michael 34% · João Victor 33% · Pedro 33% — empresa brasileira">Michael 34% · João Victor 33% · Pedro 33% — brasilianische Gesellschaft</p>
+    <p class="section-subtitle" data-de="Michael 51% · Vinicius 49% — brasilianische Gesellschaft" data-pt="Michael 51% · Vinicius 49% — empresa brasileira">Michael 51% · Vinicius 49% — brasilianische Gesellschaft</p>
 
-    <div class="team-grid">
+    <div class="team-grid team-grid--two">
       <div class="team-card">
-        <div class="team-avatar">JV</div>
-        <div class="team-name">João Victor</div>
-        <div class="team-role" data-de="Vertrieb & Partnerships" data-pt="Vendas & Parcerias">Vertrieb & Partnerships</div>
-        <div class="team-desc" data-de="Sales, Mailings, WhatsApp-Kampagnen, regionale Partnerschaften. Vor Ort in Südbrasilien, tiefe Kenntnis des lokalen Markts und der Betriebe." data-pt="Vendas, mailings, campanhas WhatsApp, parcerias regionais. Presencial no Sul do Brasil, profundo conhecimento do mercado local e dos negócios.">Sales, Mailings, WhatsApp-Kampagnen, regionale Partnerschaften. Vor Ort in Südbrasilien, tiefe Kenntnis des lokalen Markts und der Betriebe.</div>
-      </div>
-      <div class="team-card">
-        <div class="team-avatar">P</div>
-        <div class="team-name">Pedro</div>
-        <div class="team-role" data-de="Customer Success & Operations" data-pt="Sucesso do Cliente & Operações">Customer Success & Operations</div>
-        <div class="team-desc" data-de="Onboarding, Support, Qualitätssicherung, Selo-Evaluierung, Community-Management. Direkte Schnittstelle zu den Betrieben." data-pt="Onboarding, suporte, garantia de qualidade, avaliação do Selo, gestão de comunidade. Interface direta com os negócios.">Onboarding, Support, Qualitätssicherung, Selo-Evaluierung, Community-Management. Direkte Schnittstelle zu den Betrieben.</div>
+        <div class="team-avatar">V</div>
+        <div class="team-name">Vinicius</div>
+        <div class="team-role" data-de="Vertrieb & Vor-Ort-Operations" data-pt="Vendas & Operações Locais">Vertrieb & Vor-Ort-Operations</div>
+        <div class="team-desc" data-de="Sales, regionale Partnerschaften, Onboarding der Partner. Vor Ort in Südbrasilien — direkter Draht zu Hotels, Pousadas und Restaurants in der Region." data-pt="Vendas, parcerias regionais, onboarding dos parceiros. Presencial no Sul do Brasil — contato direto com hotéis, pousadas e restaurantes da região.">Sales, regionale Partnerschaften, Onboarding der Partner. Vor Ort in Südbrasilien — direkter Draht zu Hotels, Pousadas und Restaurants in der Region.</div>
       </div>
       <div class="team-card">
         <div class="team-avatar">M</div>
@@ -2295,34 +4050,34 @@ h3.subsection-title {
 
     <div class="timeline">
       <div class="timeline-item">
-        <div class="timeline-date" data-de="Monat 1–2" data-pt="Mês 1–2">Monat 1–2</div>
-        <div class="timeline-title" data-de="Plattform-Finalisierung" data-pt="Finalização da Plataforma">Plattform-Finalisierung</div>
-        <div class="timeline-desc" data-de="Letzte Optimierungen, Testing, Buchungstool-Integration" data-pt="Últimas otimizações, testes, integração da ferramenta de reservas">Letzte Optimierungen, Testing, Buchungstool-Integration</div>
+        <div class="timeline-date" data-de="Monat 1–2" data-pt="Mês 1–2" data-en="Month 1–2">Monat 1–2</div>
+        <div class="timeline-title" data-de="Content-Aufbau & erste SEO-Seiten" data-pt="Criação de Conteúdo & Primeiras Páginas SEO" data-en="Content Build-up & First SEO Pages">Content-Aufbau & erste SEO-Seiten</div>
+        <div class="timeline-desc" data-de="Systematische SEO-Seitenstruktur aufbauen, Domain-Autorität beginnen aufzubauen" data-pt="Construir estrutura sistemática de páginas SEO, começar a construir autoridade de domínio" data-en="Build systematic SEO page structure, begin building domain authority">Systematische SEO-Seitenstruktur aufbauen, Domain-Autorität beginnen aufzubauen</div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-date" data-de="Monat 2–4" data-pt="Mês 2–4" data-en="Month 2–4" data-es="Mes 2–4">Monat 2–4</div>
-        <div class="timeline-title" data-de="Sales Phase 1 — Kuratierte Routen (Weinroute PR)" data-pt="Fase de Vendas 1 — Rotas Curadas (Rota do Vinho PR)" data-en="Sales Phase 1 — Curated Routes (Wine Route PR)" data-es="Fase de Ventas 1 — Rutas Curadas (Ruta del Vino PR)">Sales Phase 1 — Kuratierte Routen (Weinroute PR)</div>
-        <div class="timeline-desc" data-de="Aggressiver Vertriebsstart mit digital-affinen Betrieben entlang etablierter Routen" data-pt="Início agressivo de vendas com negócios digitalmente avançados em rotas estabelecidas" data-en="Aggressive sales start with digitally savvy businesses along established routes" data-es="Inicio agresivo de ventas con negocios digitalmente avanzados en rutas establecidas">Aggressiver Vertriebsstart mit digital-affinen Betrieben entlang etablierter Routen</div>
+        <div class="timeline-date" data-de="Monat 2–4" data-pt="Mês 2–4" data-en="Month 2–4">Monat 2–4</div>
+        <div class="timeline-title" data-de="Sales Phase 1 — erste Listings verkaufen, kuratierte Destinationen" data-pt="Fase de Vendas 1 — Primeiros Listings, Destinos Curados" data-en="Sales Phase 1 — First Listings, Curated Destinations">Sales Phase 1 — erste Listings verkaufen, kuratierte Destinationen</div>
+        <div class="timeline-desc" data-de="Aggressiver Vertriebsstart mit digital-affinen Betrieben entlang etablierter Routen (Weinroute PR etc.)" data-pt="Início agressivo de vendas com negócios digitalmente avançados em rotas estabelecidas (Rota do Vinho PR etc.)" data-en="Aggressive sales start with digitally savvy businesses along established routes (Wine Route PR etc.)">Aggressiver Vertriebsstart mit digital-affinen Betrieben entlang etablierter Routen (Weinroute PR etc.)</div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-date" data-de="Monat 3–6" data-pt="Mês 3–6">Monat 3–6</div>
-        <div class="timeline-title" data-de="Content-Offensive — 100+ SEO-Seiten" data-pt="Ofensiva de Conteúdo — 100+ páginas SEO">Content-Offensive — 100+ SEO-Seiten</div>
-        <div class="timeline-desc" data-de="Regionsseiten, Blogposts, Kategorieseiten, Bildmaterial" data-pt="Páginas regionais, posts de blog, páginas de categoria, material visual">Regionsseiten, Blogposts, Kategorieseiten, Bildmaterial</div>
+        <div class="timeline-date" data-de="Monat 3–6" data-pt="Mês 3–6" data-en="Month 3–6">Monat 3–6</div>
+        <div class="timeline-title" data-de="100+ SEO-Seiten, erste organische Rankings" data-pt="100+ Páginas SEO, Primeiros Rankings Orgânicos" data-en="100+ SEO Pages, First Organic Rankings">100+ SEO-Seiten, erste organische Rankings</div>
+        <div class="timeline-desc" data-de="Regionsseiten, Blogposts, Kategorieseiten, Bildmaterial. Google beginnt die Domain zu ranken." data-pt="Páginas regionais, posts de blog, páginas de categoria, material visual. Google começa a ranquear o domínio." data-en="Regional pages, blog posts, category pages, visual material. Google starts ranking the domain.">Regionsseiten, Blogposts, Kategorieseiten, Bildmaterial. Google beginnt die Domain zu ranken.</div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-date" data-de="Monat 4–8" data-pt="Mês 4–8">Monat 4–8</div>
-        <div class="timeline-title" data-de="Buchungstool-Launch" data-pt="Lançamento da Ferramenta de Reservas">Buchungstool-Launch</div>
-        <div class="timeline-desc" data-de="Integration, Schulung, erste Kommissionen" data-pt="Integração, treinamento, primeiras comissões">Integration, Schulung, erste Kommissionen</div>
+        <div class="timeline-date" data-de="Monat 7–12" data-pt="Mês 7–12" data-en="Month 7–12">Monat 7–12</div>
+        <div class="timeline-title" data-de="150–200 Seiten, 20.000–40.000 Besucher/Monat, V2 Vorbereitung" data-pt="150–200 Páginas, 20.000–40.000 Visitantes/mês, Preparação V2" data-en="150–200 Pages, 20,000–40,000 Visitors/month, V2 Prep">150–200 Seiten, 20.000–40.000 Besucher/Monat, V2 Vorbereitung</div>
+        <div class="timeline-desc" data-de="Traffic-Threshold für V2 in Reichweite. Buchungssystem-Integration vorbereiten." data-pt="Threshold de tráfego para V2 ao alcance. Preparar integração do sistema de reservas." data-en="Traffic threshold for V2 within reach. Prepare booking system integration.">Traffic-Threshold für V2 in Reichweite. Buchungssystem-Integration vorbereiten.</div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-date" data-de="Monat 6–12" data-pt="Mês 6–12">Monat 6–12</div>
-        <div class="timeline-title" data-de="Expansion PR + SC — 500+ zahlende Betriebe" data-pt="Expansão PR + SC — 500+ negócios pagantes">Expansion PR + SC — 500+ zahlende Betriebe</div>
-        <div class="timeline-desc" data-de="Vertrieb in Paraná und Santa Catarina, Case Studies aus RS" data-pt="Vendas no Paraná e Santa Catarina, cases de sucesso do RS">Vertrieb in Paraná und Santa Catarina, Case Studies aus RS</div>
+        <div class="timeline-date" data-de="Monat 12+" data-pt="Mês 12+" data-en="Month 12+">Monat 12+</div>
+        <div class="timeline-title" data-de="V2 Launch — Buchungssystem bei 30.000+ Besuchern/Monat" data-pt="Lançamento V2 — Sistema de Reservas com 30.000+ Visitantes/mês" data-en="V2 Launch — Booking System at 30,000+ Visitors/month">V2 Launch — Buchungssystem bei 30.000+ Besuchern/Monat</div>
+        <div class="timeline-desc" data-de="Integration, Schulung, erste Kommissionen. 10% auf jede Buchung — ab sofort." data-pt="Integração, treinamento, primeiras comissões. 10% em cada reserva — a partir de agora." data-en="Integration, training, first commissions. 10% on every booking — from now on.">Integration, Schulung, erste Kommissionen. 10% auf jede Buchung — ab sofort.</div>
       </div>
       <div class="timeline-item">
-        <div class="timeline-date" data-de="Monat 12+" data-pt="Mês 12+">Monat 12+</div>
-        <div class="timeline-title" data-de="Daten- & Werbemonetarisierung" data-pt="Monetização de Dados & Publicidade">Daten- & Werbemonetarisierung</div>
-        <div class="timeline-desc" data-de="Newsletter-Sponsoring, Marktberichte, Display-Werbung" data-pt="Patrocínio de newsletter, relatórios de mercado, publicidade display">Newsletter-Sponsoring, Marktberichte, Display-Werbung</div>
+        <div class="timeline-date" data-de="Jahr 2+" data-pt="Ano 2+" data-en="Year 2+">Jahr 2+</div>
+        <div class="timeline-title" data-de="300+ Seiten, 60.000–120.000 Besucher/Monat, Datenmonetarisierung" data-pt="300+ Páginas, 60.000–120.000 Visitantes/mês, Monetização de Dados" data-en="300+ Pages, 60,000–120,000 Visitors/month, Data Monetization">300+ Seiten, 60.000–120.000 Besucher/Monat, Datenmonetarisierung</div>
+        <div class="timeline-desc" data-de="Newsletter-Sponsoring, Marktberichte, Display-Werbung, Webdesign für Partner" data-pt="Patrocínio de newsletter, relatórios de mercado, publicidade display, webdesign para parceiros" data-en="Newsletter sponsoring, market reports, display advertising, web design for partners">Newsletter-Sponsoring, Marktberichte, Display-Werbung, Webdesign für Partner</div>
       </div>
     </div>
 
@@ -2625,6 +4380,75 @@ function closeMobileMenu() {
   }, { threshold: 0.5 });
 
   counters.forEach(c => counterObserver.observe(c));
+})();
+
+// ===== REVENUE CALCULATOR =====
+(function() {
+  const slider = document.getElementById('calcSlider');
+  if (!slider) return;
+
+  // pages, listings revenue, v2 active threshold, v2 revenue
+  const steps = [
+    { pages: 50,  listings: 46000,  v2Active: false, v2: 0 },
+    { pages: 150, listings: 138000, v2Active: false, v2: 0 },
+    { pages: 300, listings: 276000, v2Active: true,  v2: 18000 },
+    { pages: 600, listings: 551000, v2Active: true,  v2: 72000 }
+  ];
+
+  function formatBRL(val) {
+    if (val >= 1000000) return 'R$' + (val / 1000000).toFixed(2).replace('.', ',') + ' Mio';
+    if (val >= 1000) return 'R$' + Math.round(val / 1000).toLocaleString('de-DE') + '.000';
+    return 'R$' + val.toLocaleString('de-DE');
+  }
+
+  function animateValue(el, from, to, duration) {
+    const start = performance.now();
+    function tick(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const current = Math.round(from + (to - from) * eased);
+      el.textContent = formatBRL(current);
+      if (progress < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  let prevListings = 276000;
+  let prevV2 = 18000;
+  let prevTotal = 294000;
+
+  function updateCalc() {
+    const idx = parseInt(slider.value);
+    const step = steps[idx];
+
+    document.getElementById('calcPagesDisplay').textContent = step.pages;
+
+    const listingsEl = document.getElementById('calcListingsValue');
+    const v2El = document.getElementById('calcV2Value');
+    const totalEl = document.getElementById('calcTotalValue');
+    const v2Card = document.getElementById('calcV2Card');
+
+    animateValue(listingsEl, prevListings, step.listings, 500);
+
+    if (step.v2Active) {
+      v2Card.classList.remove('inactive');
+      animateValue(v2El, prevV2 || 0, step.v2, 500);
+      animateValue(totalEl, prevTotal, step.listings + step.v2, 500);
+    } else {
+      v2Card.classList.add('inactive');
+      v2El.textContent = '—';
+      animateValue(totalEl, prevTotal, step.listings, 500);
+    }
+
+    prevListings = step.listings;
+    prevV2 = step.v2;
+    prevTotal = step.listings + (step.v2Active ? step.v2 : 0);
+  }
+
+  slider.addEventListener('input', updateCalc);
+  // Initialize
+  updateCalc();
 })();
 
 // ===== CHART.JS =====
