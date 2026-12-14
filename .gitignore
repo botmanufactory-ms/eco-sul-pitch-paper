@@ -1,0 +1,12 @@
+
+# Geheimnisse
+.env
+.env.*
+!.env.example
+
+# Abhängigkeiten und Builds
+node_modules/
+.netlify/
+
+# System
+.DS_Store
